@@ -1,0 +1,2164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Royal Debut — Eighteen Years of Magic</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Luxury Royal & Calligraphic Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons & QRCode.js -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            script: ['Great Vibes', 'Alex Brush', 'cursive'],
+            baroque: ['Cinzel Decorative', 'serif'],
+            editorial: ['Cormorant Garamond', 'serif'],
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            palacedeep: '#040d21',
+            royalnavy: '#081b44',
+            sapphire: '#143d8d',
+            skyblue: '#38bdf8',
+            crystalice: '#e0f2fe',
+            baroquegold: '#d4af37',
+            goldchampagne: '#fff3c4',
+          },
+          animation: {
+            'spin-slow': 'spin 48s linear infinite',
+            'spin-reverse': 'spinReverse 36s linear infinite',
+            'sway-chandelier': 'swayChandelier 7s ease-in-out infinite',
+            'float-royal': 'floatRoyal 6s ease-in-out infinite',
+            'shimmer-gold': 'shimmerGold 4s linear infinite',
+            'pulse-crown': 'pulseCrown 2.8s ease-in-out infinite',
+            'flicker-flame': 'flickerFlame 1.4s ease-in-out infinite alternate',
+            'wing-l': 'wingLeft 0.36s ease-in-out infinite alternate',
+            'wing-r': 'wingRight 0.36s ease-in-out infinite alternate',
+            'glide-1': 'glidePath1 22s ease-in-out infinite',
+            'glide-2': 'glidePath2 26s ease-in-out infinite',
+            'glide-3': 'glidePath3 20s ease-in-out infinite',
+            'god-ray': 'godRayPulse 8s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            spinReverse: { '0%': { transform: 'rotate(360deg)' }, '100%': { transform: 'rotate(0deg)' } },
+            swayChandelier: { '0%, 100%': { transform: 'rotate(-1.8deg)' }, '50%': { transform: 'rotate(1.8deg)' } },
+            floatRoyal: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-10px)' } },
+            shimmerGold: { '0%': { backgroundPosition: '-220% center' }, '100%': { backgroundPosition: '220% center' } },
+            pulseCrown: {
+              '0%, 100%': { boxShadow: '0 0 28px rgba(56, 189, 248, 0.7), 0 0 60px rgba(212, 175, 55, 0.5)' },
+              '50%': { boxShadow: '0 0 52px rgba(56, 189, 248, 1), 0 0 95px rgba(255, 243, 196, 0.85)' }
+            },
+            flickerFlame: {
+              '0%': { transform: 'scale(0.94) rotate(-2deg)', opacity: '0.88' },
+              '100%': { transform: 'scale(1.08) rotate(2deg)', opacity: '1' }
+            },
+            wingLeft: { '0%': { transform: 'rotateY(0deg)' }, '100%': { transform: 'rotateY(70deg)' } },
+            wingRight: { '0%': { transform: 'rotateY(0deg)' }, '100%': { transform: 'rotateY(-70deg)' } },
+            glidePath1: {
+              '0%, 100%': { transform: 'translate(0, 0) rotate(-6deg)' },
+              '33%': { transform: 'translate(75px, -55px) rotate(10deg)' },
+              '66%': { transform: 'translate(-45px, -90px) rotate(-8deg)' }
+            },
+            glidePath2: {
+              '0%, 100%': { transform: 'translate(0, 0) rotate(8deg)' },
+              '33%': { transform: 'translate(-80px, -45px) rotate(-10deg)' },
+              '66%': { transform: 'translate(40px, -85px) rotate(6deg)' }
+            },
+            glidePath3: {
+              '0%, 100%': { transform: 'translate(0, 0) rotate(-4deg)' },
+              '50%': { transform: 'translate(65px, -65px) rotate(12deg)' }
+            },
+            godRayPulse: {
+              '0%': { opacity: '0.22', transform: 'scaleX(0.96)' },
+              '100%': { opacity: '0.46', transform: 'scaleX(1.05)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --gold-liquid: linear-gradient(135deg, #8a5d10 0%, #d4af37 22%, #fff6cf 48%, #d4af37 74%, #7a500c 100%);
+      --sky-crystal: linear-gradient(135deg, #ffffff 0%, #bae6fd 32%, #38bdf8 66%, #e0f2fe 100%);
+    }
+
+    /* Royal Ballroom Velvet Sapphire & Sky-Blue Multi-Layered Background */
+    body {
+      background-color: #040d21;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(125, 211, 252, 0.42) 0%, rgba(29, 78, 216, 0.22) 42%, transparent 72%),
+        radial-gradient(circle at 14% 28%, rgba(56, 189, 248, 0.30) 0%, transparent 45%),
+        radial-gradient(circle at 86% 35%, rgba(96, 165, 250, 0.28) 0%, transparent 48%),
+        radial-gradient(circle at 50% 82%, rgba(14, 116, 144, 0.34) 0%, transparent 56%),
+        linear-gradient(180deg, #07193f 0%, #0b2966 36%, #081e4d 72%, #040d21 100%);
+      background-attachment: fixed;
+      color: #f0f9ff;
+      font-family: 'Cormorant Garamond', serif;
+      overflow-x: hidden;
+    }
+
+    /* Baroque Palace Damask & Gold Filigree Wallpaper */
+    .palace-wallpaper {
+      background-image: url("data:image/svg+xml,%3Csvg width='140' height='140' viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cpath d='M70 10 C85 28, 104 28, 118 10 C104 32, 104 51, 118 70 C104 51, 85 51, 70 70 C55 51, 36 51, 22 70 C36 51, 36 32, 22 10 C36 28, 55 28, 70 10 Z' stroke='%237dd3fc' stroke-opacity='0.11' stroke-width='1.2'/%3E%3Cpath d='M70 70 C85 88, 104 88, 118 70 C104 92, 104 111, 118 130 C104 111, 85 111, 70 130 C55 111, 36 111, 22 130 C36 111, 36 92, 22 70 C36 88, 55 88, 70 70 Z' stroke='%237dd3fc' stroke-opacity='0.11' stroke-width='1.2'/%3E%3Cpath d='M70 32 L76 42 L70 52 L64 42 Z' stroke='%23d4af37' stroke-opacity='0.18' stroke-width='1'/%3E%3Cpath d='M70 88 L76 98 L70 108 L64 98 Z' stroke='%23d4af37' stroke-opacity='0.18' stroke-width='1'/%3E%3Ccircle cx='70' cy='70' r='6' stroke='%23fff3c4' stroke-opacity='0.16' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 140px 140px;
+    }
+
+    /* Classical Fluted Marble & Gold-Trimmed Palace Columns */
+    .palace-pillar-left, .palace-pillar-right {
+      background: linear-gradient(90deg,
+        rgba(8, 27, 68, 0.92) 0%,
+        rgba(30, 64, 145, 0.68) 25%,
+        rgba(186, 230, 253, 0.25) 50%,
+        rgba(20, 52, 122, 0.75) 78%,
+        rgba(4, 13, 33, 0.95) 100%);
+      box-shadow: inset 0 0 24px rgba(212, 175, 55, 0.35), 0 0 40px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Volumetric Cathedral God-Rays */
+    .cathedral-rays {
+      background: repeating-conic-gradient(
+        from 165deg at 50% -8%,
+        rgba(186, 230, 253, 0.16) 0deg 6deg,
+        transparent 6deg 16deg,
+        rgba(255, 243, 196, 0.12) 16deg 21deg,
+        transparent 21deg 32deg
+      );
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.4) 55%, transparent 92%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.4) 55%, transparent 92%);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #040d21; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #38bdf8, #d4af37); border-radius: 9999px; }
+
+    /* Shimmer Typography */
+    .liquid-gold-text {
+      background: var(--gold-liquid);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerGold 4s linear infinite;
+    }
+
+    .crystal-sky-text {
+      background: var(--sky-crystal);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerGold 5.5s linear infinite;
+    }
+
+    /* 3D Palace Museum Artifact Cards */
+    .palace-card {
+      background: linear-gradient(160deg, rgba(16, 48, 115, 0.78) 0%, rgba(6, 19, 51, 0.90) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1.5px solid rgba(212, 175, 55, 0.62);
+      box-shadow:
+        0 26px 65px rgba(0, 0, 0, 0.58),
+        inset 0 1px 1px rgba(255, 255, 255, 0.28),
+        0 0 36px rgba(56, 189, 248, 0.2);
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .palace-card:hover {
+      border-color: #fff3c4;
+      box-shadow:
+        0 32px 75px rgba(0, 0, 0, 0.68),
+        inset 0 1px 2px rgba(255, 255, 255, 0.42),
+        0 0 50px rgba(56, 189, 248, 0.35);
+    }
+
+    .royal-ribbon-header {
+      background: linear-gradient(90deg, rgba(4,13,33,0) 0%, rgba(16,52,122,0.95) 18%, rgba(56,189,248,0.42) 50%, rgba(16,52,122,0.95) 82%, rgba(4,13,33,0) 100%);
+      border-top: 1.5px solid rgba(212, 175, 55, 0.85);
+      border-bottom: 1.5px solid rgba(212, 175, 55, 0.85);
+      box-shadow: 0 12px 35px rgba(56, 189, 248, 0.25);
+    }
+
+    /* 3D Swinging Palace Doors Gate */
+    #palace-gate {
+      perspective: 2200px;
+      transition: opacity 1.1s ease, visibility 1.1s ease;
+    }
+    #palace-gate.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .palace-door-left {
+      transform-origin: left center;
+      transition: transform 1.25s cubic-bezier(0.65, 0, 0.35, 1);
+    }
+    .palace-door-right {
+      transform-origin: right center;
+      transition: transform 1.25s cubic-bezier(0.65, 0, 0.35, 1);
+    }
+    #palace-gate.opening .palace-door-left { transform: rotateY(-108deg); }
+    #palace-gate.opening .palace-door-right { transform: rotateY(108deg); }
+    #palace-gate.opening .royal-seal-trigger {
+      transform: translate(-50%, -50%) scale(0) rotate(360deg);
+      opacity: 0;
+    }
+
+    /* 3D Coverflow Carousel */
+    .coverflow-stage { perspective: 1400px; }
+    .coverflow-item {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transition: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+
+    /* Staggered Scroll Reveal */
+    .reveal-palace {
+      opacity: 0;
+      transform: translateY(34px) scale(0.98);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-palace.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Audio Visualizer Bars */
+    @keyframes eqPulse { 0%, 100% { height: 4px; } 50% { height: 15px; } }
+    .eq-active .eq-bar:nth-child(1) { animation: eqPulse 0.6s ease-in-out infinite; }
+    .eq-active .eq-bar:nth-child(2) { animation: eqPulse 0.42s ease-in-out infinite 0.14s; }
+    .eq-active .eq-bar:nth-child(3) { animation: eqPulse 0.72s ease-in-out infinite 0.28s; }
+    .eq-active .eq-bar:nth-child(4) { animation: eqPulse 0.52s ease-in-out infinite 0.1s; }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-300 selection:text-slate-950">
+
+  <!-- ======================================================================= -->
+  <!-- MULTI-LAYERED ROYAL BALLROOM ARCHITECTURE & ANIMATED BACKDROP           -->
+  <!-- ======================================================================= -->
+  <!-- Layer 1: Baroque Damask Palace Wallpaper -->
+  <div class="fixed inset-0 palace-wallpaper pointer-events-none z-0"></div>
+
+  <!-- Layer 2: Volumetric Cathedral God-Rays -->
+  <div class="fixed inset-x-0 top-0 h-[85vh] cathedral-rays animate-god-ray pointer-events-none z-0"></div>
+
+  <!-- Layer 3: Royal Sky-Blue Velvet Stage Drapes & Gold Tassels (Top Corners) -->
+  <div class="fixed top-0 inset-x-0 pointer-events-none z-10 flex justify-between overflow-hidden">
+    <svg class="w-48 sm:w-80 md:w-96 h-auto opacity-90 drop-shadow-[0_16px_30px_rgba(0,0,0,0.75)]" viewBox="0 0 320 220" fill="none">
+      <path d="M0 0 H320 C240 45, 165 75, 95 130 C55 162, 24 195, 0 220 Z" fill="url(#drapeGradL)"/>
+      <path d="M0 0 H245 C180 42, 120 75, 65 135 C35 165, 15 190, 0 210 Z" fill="#0b2966" opacity="0.72"/>
+      <path d="M320 0 C240 45, 165 75, 95 130 C55 162, 24 195, 0 220" stroke="#d4af37" stroke-width="3.5"/>
+      <path d="M95 130 L95 172" stroke="#d4af37" stroke-width="2.5"/>
+      <circle cx="95" cy="176" r="5" fill="#fff3c4"/>
+      <path d="M90 180 L100 180 L103 202 L87 202 Z" fill="#d4af37"/>
+      <defs>
+        <linearGradient id="drapeGradL" x1="0" y1="0" x2="260" y2="180" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#061638"/>
+          <stop offset="0.5" stop-color="#1d4ed8"/>
+          <stop offset="1" stop-color="#38bdf8"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <svg class="w-48 sm:w-80 md:w-96 h-auto opacity-90 scale-x-[-1] drop-shadow-[0_16px_30px_rgba(0,0,0,0.75)]" viewBox="0 0 320 220" fill="none">
+      <path d="M0 0 H320 C240 45, 165 75, 95 130 C55 162, 24 195, 0 220 Z" fill="url(#drapeGradR)"/>
+      <path d="M0 0 H245 C180 42, 120 75, 65 135 C35 165, 15 190, 0 210 Z" fill="#0b2966" opacity="0.72"/>
+      <path d="M320 0 C240 45, 165 75, 95 130 C55 162, 24 195, 0 220" stroke="#d4af37" stroke-width="3.5"/>
+      <path d="M95 130 L95 172" stroke="#d4af37" stroke-width="2.5"/>
+      <circle cx="95" cy="176" r="5" fill="#fff3c4"/>
+      <path d="M90 180 L100 180 L103 202 L87 202 Z" fill="#d4af37"/>
+      <defs>
+        <linearGradient id="drapeGradR" x1="0" y1="0" x2="260" y2="180" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#061638"/>
+          <stop offset="0.5" stop-color="#1d4ed8"/>
+          <stop offset="1" stop-color="#38bdf8"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- Layer 4: Fluted Marble & Gold-Trimmed Palace Pillars Framing Left & Right Viewport -->
+  <div id="pillar-left" class="hidden lg:block fixed inset-y-0 left-0 w-14 xl:w-20 palace-pillar-left border-r-2 border-[#d4af37]/60 pointer-events-none z-10">
+    <div class="h-full w-full flex justify-around px-2 opacity-40">
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+    </div>
+  </div>
+  <div id="pillar-right" class="hidden lg:block fixed inset-y-0 right-0 w-14 xl:w-20 palace-pillar-right border-l-2 border-[#d4af37]/60 pointer-events-none z-10">
+    <div class="h-full w-full flex justify-around px-2 opacity-40">
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+      <div class="w-1 h-full bg-gradient-to-b from-[#d4af37] via-sky-200 to-[#d4af37]"></div>
+    </div>
+  </div>
+
+  <!-- Layer 5: 5 Animated 3D-Flapping Iridescent Sky-Blue & Gold Monarch Butterflies -->
+  <div class="fixed inset-0 pointer-events-none z-10 overflow-hidden">
+    <div class="absolute top-[18%] left-[10%] animate-glide-1 opacity-90">
+      <svg width="46" height="38" viewBox="0 0 46 38" fill="none" style="perspective: 220px;">
+        <g class="animate-wing-l" style="transform-origin: 23px 19px;">
+          <path d="M23 19C13 3 1 4 4 17C5 25 15 24 23 19Z" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.3"/>
+          <path d="M23 20C14 23 8 32 15 35C20 37 22 28 23 20Z" fill="#38bdf8" stroke="#d4af37" stroke-width="1.1"/>
+        </g>
+        <g class="animate-wing-r" style="transform-origin: 23px 19px;">
+          <path d="M23 19C33 3 45 4 42 17C41 25 31 24 23 19Z" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.3"/>
+          <path d="M23 20C32 23 38 32 31 35C26 37 24 28 23 20Z" fill="#38bdf8" stroke="#d4af37" stroke-width="1.1"/>
+        </g>
+        <line x1="23" y1="10" x2="23" y2="29" stroke="#fff3c4" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="absolute top-[38%] right-[11%] animate-glide-2 opacity-85" style="animation-delay: -5s;">
+      <svg width="42" height="34" viewBox="0 0 46 38" fill="none" style="perspective: 220px;">
+        <g class="animate-wing-l" style="transform-origin: 23px 19px;">
+          <path d="M23 19C13 3 1 4 4 17C5 25 15 24 23 19Z" fill="#bae6fd" stroke="#d4af37" stroke-width="1.3"/>
+          <path d="M23 20C14 23 8 32 15 35C20 37 22 28 23 20Z" fill="#60a5fa" stroke="#fff3c4" stroke-width="1.1"/>
+        </g>
+        <g class="animate-wing-r" style="transform-origin: 23px 19px;">
+          <path d="M23 19C33 3 45 4 42 17C41 25 31 24 23 19Z" fill="#bae6fd" stroke="#d4af37" stroke-width="1.3"/>
+          <path d="M23 20C32 23 38 32 31 35C26 37 24 28 23 20Z" fill="#60a5fa" stroke="#fff3c4" stroke-width="1.1"/>
+        </g>
+        <line x1="23" y1="10" x2="23" y2="29" stroke="#fff3c4" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="absolute top-[60%] left-[12%] animate-glide-3 opacity-80" style="animation-delay: -9s;">
+      <svg width="40" height="32" viewBox="0 0 46 38" fill="none" style="perspective: 220px;">
+        <g class="animate-wing-l" style="transform-origin: 23px 19px;">
+          <path d="M23 19C13 3 1 4 4 17C5 25 15 24 23 19Z" fill="#e0f2fe" stroke="#d4af37" stroke-width="1.3"/>
+          <path d="M23 20C14 23 8 32 15 35C20 37 22 28 23 20Z" fill="#38bdf8" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <g class="animate-wing-r" style="transform-origin: 23px 19px;">
+          <path d="M23 19C33 3 45 4 42 17C41 25 31 24 23 19Z" fill="#e0f2fe" stroke="#d4af37" stroke-width="1.3"/>
+          <path d="M23 20C32 23 38 32 31 35C26 37 24 28 23 20Z" fill="#38bdf8" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <line x1="23" y1="10" x2="23" y2="29" stroke="#fff3c4" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="absolute top-[76%] right-[14%] animate-glide-1 opacity-80" style="animation-delay: -13s;">
+      <svg width="36" height="30" viewBox="0 0 46 38" fill="none" style="perspective: 220px;">
+        <g class="animate-wing-l" style="transform-origin: 23px 19px;">
+          <path d="M23 19C13 3 1 4 4 17C5 25 15 24 23 19Z" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.2"/>
+          <path d="M23 20C14 23 8 32 15 35C20 37 22 28 23 20Z" fill="#2563eb" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <g class="animate-wing-r" style="transform-origin: 23px 19px;">
+          <path d="M23 19C33 3 45 4 42 17C41 25 31 24 23 19Z" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.2"/>
+          <path d="M23 20C32 23 38 32 31 35C26 37 24 28 23 20Z" fill="#2563eb" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <line x1="23" y1="10" x2="23" y2="29" stroke="#fff3c4" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="absolute top-[25%] right-[24%] animate-glide-3 opacity-75" style="animation-delay: -3s;">
+      <svg width="32" height="26" viewBox="0 0 46 38" fill="none" style="perspective: 220px;">
+        <g class="animate-wing-l" style="transform-origin: 23px 19px;">
+          <path d="M23 19C13 3 1 4 4 17C5 25 15 24 23 19Z" fill="#fff3c4" stroke="#38bdf8" stroke-width="1.2"/>
+          <path d="M23 20C14 23 8 32 15 35C20 37 22 28 23 20Z" fill="#7dd3fc" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <g class="animate-wing-r" style="transform-origin: 23px 19px;">
+          <path d="M23 19C33 3 45 4 42 17C41 25 31 24 23 19Z" fill="#fff3c4" stroke="#38bdf8" stroke-width="1.2"/>
+          <path d="M23 20C32 23 38 32 31 35C26 37 24 28 23 20Z" fill="#7dd3fc" stroke="#d4af37" stroke-width="1"/>
+        </g>
+        <line x1="23" y1="10" x2="23" y2="29" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Layer 6: Multi-Layer HTML5 Canvas (Diamond Starfield, Silk Petals, Bokeh, Mouse Fairy Trail & Click Starbursts) -->
+  <canvas id="royal-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-20"></canvas>
+
+  <!-- ======================================================================= -->
+  <!-- GRAND ENTRANCE GATE — 3D SWINGING ROYAL PALACE DOORS & WAX SEAL         -->
+  <!-- ======================================================================= -->
+  <div id="palace-gate" class="fixed inset-0 z-50 flex overflow-hidden bg-[#040d21]">
+    <!-- Left Palace Door -->
+    <div class="palace-door-left relative w-1/2 h-full bg-gradient-to-br from-[#0c2d6e] via-[#081d4a] to-[#040d21] border-r-2 border-[#d4af37] palace-wallpaper flex items-center justify-end pr-4 sm:pr-10 shadow-[inset_-25px_0_60px_rgba(0,0,0,0.75)]">
+      <div class="w-[82%] h-[86%] border-2 border-[#d4af37]/75 rounded-tl-[90px] rounded-bl-2xl p-3 flex flex-col justify-between bg-sky-950/35">
+        <div class="h-1/2 border border-[#d4af37]/50 rounded-tl-[75px] flex items-center justify-center">
+          <svg class="w-24 sm:w-36 opacity-50" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="46" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path d="M60 18 L72 48 L102 60 L72 72 L60 102 L48 72 L18 60 L48 48 Z" stroke="#7dd3fc" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="h-[44%] border border-[#d4af37]/50 rounded-bl-xl"></div>
+      </div>
+    </div>
+
+    <!-- Right Palace Door -->
+    <div class="palace-door-right relative w-1/2 h-full bg-gradient-to-bl from-[#0c2d6e] via-[#081d4a] to-[#040d21] border-l-2 border-[#d4af37] palace-wallpaper flex items-center justify-start pl-4 sm:pl-10 shadow-[inset_25px_0_60px_rgba(0,0,0,0.75)]">
+      <div class="w-[82%] h-[86%] border-2 border-[#d4af37]/75 rounded-tr-[90px] rounded-br-2xl p-3 flex flex-col justify-between bg-sky-950/35">
+        <div class="h-1/2 border border-[#d4af37]/50 rounded-tr-[75px] flex items-center justify-center">
+          <svg class="w-24 sm:w-36 opacity-50" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="46" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path d="M60 18 L72 48 L102 60 L72 72 L60 102 L48 72 L18 60 L48 48 Z" stroke="#7dd3fc" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="h-[44%] border border-[#d4af37]/50 rounded-br-xl"></div>
+      </div>
+    </div>
+
+    <!-- Center 3D Baroque Wax Seal Trigger & Royal Invitation Banner -->
+    <div class="royal-seal-trigger absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-30 flex flex-col items-center text-center px-4 w-full max-w-md transition-all duration-700">
+      <div class="mb-4 px-5 py-1.5 rounded-full bg-[#040d21]/90 border border-[#d4af37] shadow-xl">
+        <p class="font-sans text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.32em] text-amber-200">
+          ✦ By Royal Decree ✦
+        </p>
+      </div>
+
+      <h2 class="font-script text-5xl sm:text-6xl crystal-sky-text drop-shadow-[0_6px_22px_rgba(0,0,0,0.9)] mb-1">
+        You Are Cordially Invited
+      </h2>
+      <p id="gate-subtitle-name" class="font-baroque font-bold text-sm sm:text-base tracking-[0.25em] liquid-gold-text uppercase mb-7">
+        AURELIA FAYE — XVIII
+      </p>
+
+      <!-- Glowing 3D Wax Seal Button -->
+      <button onclick="openPalaceDoors()" aria-label="Tap the Royal Seal to Enter"
+        class="group relative cursor-pointer focus:outline-none">
+        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-[#fff6cf] via-[#d4af37] to-[#7a500c] p-2 animate-pulse-crown group-hover:scale-110 transition-transform duration-300">
+          <div class="w-full h-full rounded-full border-2 border-[#fff6cf] bg-gradient-to-tr from-[#061638] via-[#143d8d] to-[#38bdf8] flex flex-col items-center justify-center shadow-inner">
+            <i data-lucide="crown" class="w-6 h-6 text-amber-200 mb-0.5"></i>
+            <span class="font-baroque font-black text-2xl sm:text-3xl leading-none liquid-gold-text">XVIII</span>
+            <span class="font-sans text-[8px] font-extrabold uppercase tracking-[0.22em] text-sky-100 mt-1">Enter Palace</span>
+          </div>
+        </div>
+      </button>
+
+      <button onclick="openPalaceDoors()"
+        class="mt-6 px-6 py-2 rounded-full bg-[#040d21]/85 border border-[#d4af37]/70 font-editorial italic text-lg sm:text-xl text-amber-100 hover:text-white hover:border-sky-300 transition cursor-pointer shadow-lg">
+        Tap the Royal Seal to Enter
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 1. TOP NAVIGATION BAR (GLASSMORPHIC ROYAL GOLD & SAPPHIRE)              -->
+  <!-- ======================================================================= -->
+  <header class="fixed top-3 inset-x-0 z-40 px-3 sm:px-6 pointer-events-none">
+    <div class="max-w-6xl mx-auto h-14 px-3.5 sm:px-6 rounded-full bg-[#040d21]/88 backdrop-blur-xl border border-[#d4af37]/75 shadow-[0_14px_45px_rgba(0,0,0,0.7)] flex items-center justify-between gap-2 pointer-events-auto">
+      <!-- Left: Crown Crest + Debutante's Name -->
+      <a href="#hero-portrait" class="flex items-center gap-2 shrink-0">
+        <span class="w-8 h-8 rounded-full bg-gradient-to-tr from-[#d4af37] via-[#fff3c4] to-[#9a6b17] text-[#040d21] flex items-center justify-center shadow-md">
+          <i data-lucide="crown" class="w-4 h-4"></i>
+        </span>
+        <span id="nav-brand-title" class="font-baroque font-bold text-xs sm:text-sm md:text-base tracking-wider liquid-gold-text">
+          Aurelia Faye — XVIII
+        </span>
+      </a>
+
+      <!-- Center: Quick Jump Pills -->
+      <nav class="hidden xl:flex items-center gap-1.5 text-[10px] font-sans font-bold uppercase tracking-[0.14em] text-sky-100">
+        <a href="#hero-portrait" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">The Royal Portrait</a>
+        <a href="#location-pass" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">Location</a>
+        <a href="#attire-scroll" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">Attire</a>
+        <a href="#pavilion-roses" onclick="setPavilionTab('ALL')" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">18 Roses</a>
+        <a href="#pavilion-candles" onclick="setPavilionTab('ALL')" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">18 Candles</a>
+        <a href="#pavilion-bills" onclick="setPavilionTab('ALL')" class="px-3 py-1.5 rounded-full hover:bg-sky-400/20 hover:text-amber-200 transition">18 Bills</a>
+      </nav>
+
+      <!-- Right: Music Box Waltz Toggle + Glowing Gold Edit Photos & 18s Button -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="toggleRoyalWaltz()"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-400/20 hover:bg-sky-400/30 border border-sky-300/50 text-sky-100 font-sans text-xs font-semibold transition cursor-pointer">
+          <div id="audio-eq" class="flex items-end gap-0.5 h-3.5">
+            <span class="eq-bar w-0.5 h-1.5 bg-amber-300 rounded-full"></span>
+            <span class="eq-bar w-0.5 h-3 bg-sky-300 rounded-full"></span>
+            <span class="eq-bar w-0.5 h-2 bg-amber-300 rounded-full"></span>
+            <span class="eq-bar w-0.5 h-2.5 bg-sky-300 rounded-full"></span>
+          </div>
+          <span id="music-btn-label" class="hidden sm:inline">Waltz</span>
+        </button>
+
+        <button onclick="openStudioLogin()"
+          class="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-gradient-to-r from-[#d4af37] via-[#fff3c4] to-[#c59b27] text-[#040d21] font-sans text-[11px] sm:text-xs font-extrabold tracking-wider uppercase shadow-[0_0_24px_rgba(212,175,55,0.65)] hover:scale-105 transition cursor-pointer">
+          <span>👑 Edit Photos & 18s</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN ROYAL BALLROOM SHOWCASE                                            -->
+  <!-- ======================================================================= -->
+  <main class="relative z-10 pt-16 pb-28 space-y-14">
+
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION: HANGING CRYSTAL CHANDELIER + TRIPLE-RING ASTROLABE      -->
+    <!-- ===================================================================== -->
+    <section id="hero-portrait" class="relative px-4 pt-2 pb-6 text-center">
+      <!-- Hanging Sparkling Crystal Chandelier SVG -->
+      <div class="w-72 sm:w-96 mx-auto -mt-2 mb-1 origin-top animate-sway-chandelier pointer-events-none select-none">
+        <svg viewBox="0 0 360 150" fill="none" class="w-full h-auto drop-shadow-[0_12px_28px_rgba(125,211,252,0.55)]">
+          <!-- Gold Chain -->
+          <line x1="180" y1="0" x2="180" y2="34" stroke="#d4af37" stroke-width="3"/>
+          <circle cx="180" cy="34" r="6" fill="#fff3c4" stroke="#d4af37" stroke-width="2"/>
+          <!-- Upper Crystal Crown Tier -->
+          <path d="M125 56 Q180 34 235 56" stroke="#d4af37" stroke-width="2.5"/>
+          <path d="M90 82 Q180 52 270 82" stroke="#d4af37" stroke-width="3"/>
+          <!-- Candle Lights on Chandelier -->
+          <g fill="#fff3c4">
+            <rect x="86" y="66" width="6" height="14" rx="2"/>
+            <circle cx="89" cy="61" r="4" fill="#7dd3fc"/>
+            <rect x="132" y="54" width="6" height="14" rx="2"/>
+            <circle cx="135" cy="49" r="4" fill="#fff3c4"/>
+            <rect x="222" y="54" width="6" height="14" rx="2"/>
+            <circle cx="225" cy="49" r="4" fill="#fff3c4"/>
+            <rect x="268" y="66" width="6" height="14" rx="2"/>
+            <circle cx="271" cy="61" r="4" fill="#7dd3fc"/>
+          </g>
+          <!-- Hanging Crystal Prisms -->
+          <g fill="#e0f2fe" stroke="#38bdf8" stroke-width="0.9">
+            <polygon points="105,82 100,104 105,112 110,104"/>
+            <polygon points="130,76 124,106 130,116 136,106"/>
+            <polygon points="155,72 148,112 155,124 162,112"/>
+            <polygon points="180,70 171,122 180,138 189,122" fill="#fff3c4" stroke="#d4af37"/>
+            <polygon points="205,72 198,112 205,124 212,112"/>
+            <polygon points="230,76 224,106 230,116 236,106"/>
+            <polygon points="255,82 250,104 255,112 260,104"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="max-w-4xl mx-auto space-y-6 reveal-palace">
+        <div class="space-y-1">
+          <p class="font-sans text-[11px] font-extrabold uppercase tracking-[0.36em] text-sky-200">
+            ✦ The Royal Debut Celebration ✦
+          </p>
+          <h2 class="font-script text-4xl sm:text-6xl liquid-gold-text">
+            Eighteen Years of Grace
+          </h2>
+        </div>
+
+        <!-- Giant Rotating Triple-Ring Baroque Gold Astrolabe & Sky-Blue Rose Wreath -->
+        <div class="relative w-76 h-76 sm:w-[410px] sm:h-[410px] mx-auto my-2 flex items-center justify-center">
+          <!-- Ring 1: Outer Celestial Zodiac / Star Ring -->
+          <div class="absolute -inset-5 rounded-full border border-dashed border-sky-300/65 animate-spin-slow pointer-events-none"></div>
+          <!-- Ring 2: Middle Reverse Gold Filigree Ring -->
+          <div class="absolute -inset-2 rounded-full border-2 border-dotted border-[#d4af37]/85 animate-spin-reverse pointer-events-none"></div>
+
+          <!-- Ring 3: Ornate Baroque Gold Medallion & Crown Tiara Crest -->
+          <svg class="absolute -inset-6 w-[calc(100%+3rem)] h-[calc(100%+3rem)] z-20 pointer-events-none drop-shadow-[0_18px_40px_rgba(0,0,0,0.85)]" viewBox="0 0 380 380" fill="none">
+            <circle cx="190" cy="190" r="162" stroke="url(#royalAstrolabeGold)" stroke-width="12"/>
+            <circle cx="190" cy="190" r="150" stroke="#fff6cf" stroke-width="2" stroke-dasharray="6 4"/>
+            <circle cx="190" cy="190" r="173" stroke="#8a5d10" stroke-width="2"/>
+            <!-- Royal Crown Crest at Top -->
+            <path d="M150 28 L162 10 L176 22 L190 4 L204 22 L218 10 L230 28 Z" fill="url(#royalAstrolabeGold)" stroke="#fff6cf" stroke-width="1.2"/>
+            <circle cx="190" cy="4" r="4" fill="#7dd3fc"/>
+            <circle cx="162" cy="10" r="3" fill="#7dd3fc"/>
+            <circle cx="218" cy="10" r="3" fill="#7dd3fc"/>
+            <!-- Bottom Baroque Flourish -->
+            <path d="M138 348 C160 368, 176 374, 190 377 C204 374, 220 368, 242 348 C218 356, 204 353, 190 364 C176 353, 162 356, 138 348 Z" fill="url(#royalAstrolabeGold)"/>
+            <defs>
+              <linearGradient id="royalAstrolabeGold" x1="20" y1="20" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7a500c"/>
+                <stop offset="0.28" stop-color="#fff6cf"/>
+                <stop offset="0.5" stop-color="#ffffff"/>
+                <stop offset="0.74" stop-color="#d4af37"/>
+                <stop offset="1" stop-color="#7a500c"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- Main Debutante Portrait -->
+          <div class="relative z-10 w-68 h-68 sm:w-88 sm:h-88 rounded-full overflow-hidden bg-gradient-to-b from-[#0b2966] to-[#040d21] shadow-inner">
+            <img id="hero-main-img" src="" alt="Debutante Royal Portrait" class="w-full h-full object-cover hover:scale-105 transition duration-700" />
+          </div>
+
+          <!-- Sky-Blue Rose Wreath Clusters -->
+          <div class="absolute -bottom-3 -left-3 z-30 pointer-events-none animate-float-royal">
+            <svg width="104" height="86" viewBox="0 0 104 86" fill="none">
+              <circle cx="36" cy="52" r="28" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.6"/>
+              <circle cx="66" cy="60" r="22" fill="#bae6fd" stroke="#d4af37" stroke-width="1.5"/>
+              <circle cx="28" cy="28" r="18" fill="#e0f2fe"/>
+            </svg>
+          </div>
+          <div class="absolute -bottom-3 -right-3 z-30 pointer-events-none scale-x-[-1] animate-float-royal">
+            <svg width="104" height="86" viewBox="0 0 104 86" fill="none">
+              <circle cx="36" cy="52" r="28" fill="#7dd3fc" stroke="#fff3c4" stroke-width="1.6"/>
+              <circle cx="66" cy="60" r="22" fill="#bae6fd" stroke="#d4af37" stroke-width="1.5"/>
+              <circle cx="28" cy="28" r="18" fill="#e0f2fe"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Debutante Full Name, Date Badge & Live Countdown -->
+        <div class="pt-4 space-y-2.5">
+          <h1 id="hero-debutante-name" class="font-script text-6xl sm:text-8xl crystal-sky-text drop-shadow-[0_8px_28px_rgba(56,189,248,0.5)] leading-tight">
+            Aurelia Faye
+          </h1>
+          <div class="inline-flex items-center gap-3 px-6 py-1.5 rounded-full bg-[#040d21]/80 border border-[#d4af37] shadow-lg">
+            <span class="w-2 h-2 rounded-full bg-sky-300"></span>
+            <span class="font-baroque font-black text-base sm:text-xl tracking-[0.26em] liquid-gold-text uppercase">
+              TURNS EIGHTEEN • XVIII
+            </span>
+            <span class="w-2 h-2 rounded-full bg-sky-300"></span>
+          </div>
+          <p id="hero-date-badge" class="font-editorial font-bold text-xl sm:text-2xl text-sky-100">
+            Saturday, July 18, 2026 • 5:00 PM
+          </p>
+        </div>
+
+        <!-- Live Shimmering Countdown Timer -->
+        <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-xl mx-auto pt-1">
+          <div class="palace-card tilt-card rounded-2xl py-3.5 px-2">
+            <div id="cd-days" class="font-editorial font-bold text-3xl sm:text-5xl crystal-sky-text">00</div>
+            <div class="text-[9px] sm:text-[10px] font-sans font-extrabold uppercase tracking-[0.22em] text-amber-200 mt-1">Days</div>
+          </div>
+          <div class="palace-card tilt-card rounded-2xl py-3.5 px-2">
+            <div id="cd-hours" class="font-editorial font-bold text-3xl sm:text-5xl crystal-sky-text">00</div>
+            <div class="text-[9px] sm:text-[10px] font-sans font-extrabold uppercase tracking-[0.22em] text-amber-200 mt-1">Hours</div>
+          </div>
+          <div class="palace-card tilt-card rounded-2xl py-3.5 px-2">
+            <div id="cd-mins" class="font-editorial font-bold text-3xl sm:text-5xl crystal-sky-text">00</div>
+            <div class="text-[9px] sm:text-[10px] font-sans font-extrabold uppercase tracking-[0.22em] text-amber-200 mt-1">Minutes</div>
+          </div>
+          <div class="palace-card tilt-card rounded-2xl py-3.5 px-2">
+            <div id="cd-secs" class="font-editorial font-bold text-3xl sm:text-5xl liquid-gold-text">00</div>
+            <div class="text-[9px] sm:text-[10px] font-sans font-extrabold uppercase tracking-[0.22em] text-sky-300 mt-1">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 3D Coverflow / Royal Gallery Carousel -->
+      <div class="max-w-5xl mx-auto mt-14 space-y-5 reveal-palace">
+        <div class="royal-ribbon-header py-3 px-6 rounded-2xl">
+          <h3 class="font-baroque font-bold text-xl sm:text-3xl tracking-[0.22em] liquid-gold-text uppercase">
+            THE ROYAL GALLERY
+          </h3>
+          <p class="font-editorial italic text-base sm:text-lg text-sky-100">Swipe, use arrows, or click any portrait to admire in crystal fullscreen</p>
+        </div>
+
+        <div class="relative h-[370px] sm:h-[440px] coverflow-stage flex items-center justify-center overflow-hidden select-none" id="coverflow-container">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <div class="flex items-center justify-center gap-4">
+          <button onclick="shiftCoverflow(-1)" aria-label="Previous Portrait"
+            class="w-11 h-11 rounded-full bg-[#040d21]/85 border border-[#d4af37] text-amber-200 hover:bg-[#d4af37] hover:text-[#040d21] flex items-center justify-center shadow-lg transition cursor-pointer">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <span id="coverflow-indicator" class="font-sans text-xs font-bold uppercase tracking-[0.25em] text-sky-200">
+            Portrait 1 of 5
+          </span>
+          <button onclick="shiftCoverflow(1)" aria-label="Next Portrait"
+            class="w-11 h-11 rounded-full bg-[#040d21]/85 border border-[#d4af37] text-amber-200 hover:bg-[#d4af37] hover:text-[#040d21] flex items-center justify-center shadow-lg transition cursor-pointer">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ROYAL VENUE & LOCATION PASS (3D EMBOSSED TICKET + LIVE QR CODE)       -->
+    <!-- ===================================================================== -->
+    <section id="location-pass" class="px-4 reveal-palace">
+      <div class="max-w-3xl mx-auto space-y-6">
+        <div class="royal-ribbon-header py-3 px-6 rounded-2xl text-center">
+          <h2 class="font-baroque font-bold text-2xl sm:text-3xl tracking-[0.22em] liquid-gold-text uppercase">
+            ROYAL VENUE & LOCATION PASS
+          </h2>
+        </div>
+
+        <div class="palace-card tilt-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+          <!-- Embossed Corner Filigree -->
+          <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-[#d4af37] rounded-tl-lg pointer-events-none"></div>
+          <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-[#d4af37] rounded-tr-lg pointer-events-none"></div>
+          <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-[#d4af37] rounded-bl-lg pointer-events-none"></div>
+          <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-[#d4af37] rounded-br-lg pointer-events-none"></div>
+
+          <div class="grid md:grid-cols-[1fr_auto] gap-6 items-center text-center md:text-left">
+            <div class="space-y-3">
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sky-400/20 border border-sky-300/45 font-sans text-[10px] font-extrabold uppercase tracking-[0.25em] text-sky-200">
+                <i data-lucide="castle" class="w-3.5 h-3.5 text-amber-300"></i>
+                Grand Ballroom Reception
+              </span>
+              <h3 id="venue-title" class="font-baroque font-black text-2xl sm:text-3xl liquid-gold-text uppercase">
+                THE CRYSTAL SAPPHIRE BALLROOM
+              </h3>
+              <p id="venue-address-text" class="font-editorial text-xl sm:text-2xl text-sky-50 leading-snug">
+                Grand Ayala Avenue Pavilion, Makati City, Metro Manila
+              </p>
+              <div class="pt-1 space-y-1 font-sans text-xs font-bold uppercase tracking-widest text-amber-200">
+                <p id="venue-datetime-text">July 18, 2026 • Assembly 4:30 PM • Program 5:00 PM</p>
+              </div>
+              <p class="font-editorial italic text-base sm:text-lg text-sky-200/90 pt-1">
+                Kindly arrive promptly, especially all honored participants of the 18 Roses, 18 Candles, and 18 Blue Bills.
+              </p>
+              <div class="pt-2">
+                <a id="venue-maps-btn" href="https://maps.google.com/?q=Makati+City" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#d4af37] via-[#fff3c4] to-[#c59b27] text-[#040d21] font-baroque font-black text-xs tracking-[0.2em] uppercase shadow-[0_0_25px_rgba(212,175,55,0.55)] hover:scale-105 transition">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                  <span>Open in Google Maps</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Live Generated QR Code Box -->
+            <div class="flex flex-col items-center justify-center space-y-2">
+              <div class="p-3 rounded-2xl bg-white border-2 border-[#d4af37] shadow-[0_0_30px_rgba(56,189,248,0.45)]">
+                <div id="venue-qrcode-box" class="w-36 h-36 flex items-center justify-center"></div>
+              </div>
+              <span class="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-sky-200">Scan for Directions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MANDATORY DRESS CODE SCROLL (STRICTLY ENFORCED)                       -->
+    <!-- ===================================================================== -->
+    <section id="attire-scroll" class="px-4 reveal-palace">
+      <div class="max-w-4xl mx-auto space-y-6">
+        <div class="royal-ribbon-header py-3 px-6 rounded-2xl text-center">
+          <h2 class="font-baroque font-bold text-2xl sm:text-3xl tracking-[0.22em] liquid-gold-text uppercase">
+            MANDATORY ROYAL DRESS CODE
+          </h2>
+        </div>
+
+        <!-- Unrolled Royal Parchment & Sapphire Silk Scroll -->
+        <div class="relative">
+          <!-- Top Scroll Rod & Gold Finials -->
+          <div class="h-4 mx-2 rounded-full bg-gradient-to-r from-[#7a500c] via-[#fff3c4] to-[#7a500c] shadow-lg flex items-center justify-between px-1">
+            <span class="w-6 h-6 -ml-3 rounded-full bg-gradient-to-br from-[#fff3c4] to-[#8a5d10] border border-[#040d21] shadow"></span>
+            <span class="w-6 h-6 -mr-3 rounded-full bg-gradient-to-br from-[#fff3c4] to-[#8a5d10] border border-[#040d21] shadow"></span>
+          </div>
+
+          <div class="palace-card mx-4 sm:mx-8 -my-1 px-6 sm:px-12 py-8 sm:py-10 border-x-2 border-[#d4af37] text-center space-y-7">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] font-sans text-[10px] font-black uppercase tracking-[0.24em]">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                Strictly Enforced For All Invited Guests
+              </span>
+              <h3 class="font-baroque font-black text-2xl sm:text-4xl crystal-sky-text uppercase">
+                BLUE OR SKY BLUE FORMAL ATTIRE
+              </h3>
+              <p id="dress-code-note-text" class="font-editorial font-semibold text-xl sm:text-2xl text-sky-50 max-w-2xl mx-auto leading-relaxed">
+                All guests are required to wear <strong class="text-sky-300">Sky Blue</strong> or <strong class="text-sky-300">Blue</strong> formal/semi-formal attire.
+                <br class="hidden sm:inline" />
+                <span class="text-amber-200 font-bold">Or Plain Black / Plain White</span> if blue attire is unavailable.
+              </p>
+            </div>
+
+            <!-- Interactive Clickable Fabric Shimmer Swatches -->
+            <div class="space-y-3">
+              <p class="font-sans text-[10px] font-bold uppercase tracking-[0.25em] text-sky-200/80">
+                Approved Palette Swatches (Tap Any Swatch to Inspect)
+              </p>
+              <div class="grid grid-cols-3 sm:grid-cols-6 gap-3 max-w-2xl mx-auto">
+                <button onclick="selectFabricSwatch('Cinderella Sky', '#7dd3fc')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-[#d4af37]/40 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#38bdf8] via-[#bae6fd] to-white border-2 border-[#d4af37] shadow-[0_0_18px_rgba(125,211,252,0.7)] group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-sky-100">Cinderella Sky</span>
+                </button>
+                <button onclick="selectFabricSwatch('Ice Blue', '#e0f2fe')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-[#d4af37]/40 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#bae6fd] via-[#e0f2fe] to-white border-2 border-[#d4af37] shadow-[0_0_18px_rgba(224,242,254,0.7)] group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-sky-100">Ice Blue</span>
+                </button>
+                <button onclick="selectFabricSwatch('Powder Blue', '#93c5fd')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-[#d4af37]/40 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#60a5fa] via-[#93c5fd] to-[#dbeafe] border-2 border-[#d4af37] shadow-[0_0_18px_rgba(147,197,253,0.7)] group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-sky-100">Powder Blue</span>
+                </button>
+                <button onclick="selectFabricSwatch('Royal Sapphire', '#1d4ed8')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-[#d4af37]/40 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#1e3a8a] via-[#1d4ed8] to-[#60a5fa] border-2 border-[#d4af37] shadow-[0_0_18px_rgba(29,78,216,0.8)] group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-sky-100">Royal Sapphire</span>
+                </button>
+                <button onclick="selectFabricSwatch('Plain Black (Fallback)', '#090d16')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-amber-300/60 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#020617] via-[#0f172a] to-[#334155] border-2 border-[#fff3c4] shadow-lg group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-amber-200">Plain Black</span>
+                </button>
+                <button onclick="selectFabricSwatch('Plain White (Fallback)', '#ffffff')" class="group flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-white/15 border border-amber-300/60 transition cursor-pointer">
+                  <span class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#e2e8f0] via-[#ffffff] to-[#f8fafc] border-2 border-[#fff3c4] shadow-lg group-hover:scale-110 transition"></span>
+                  <span class="font-sans text-[10px] font-bold text-amber-200">Plain White</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Illustrated Silhouette Guides for Ladies & Gentlemen -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded-2xl bg-[#040d21]/75 p-5 border border-[#d4af37]/50 flex items-center gap-4 text-left">
+                <svg class="w-14 h-20 shrink-0" viewBox="0 0 64 96" fill="none">
+                  <circle cx="32" cy="14" r="8" fill="#bae6fd" stroke="#d4af37" stroke-width="1.5"/>
+                  <path d="M22 28 L42 28 L38 44 L52 88 L12 88 L26 44 Z" fill="url(#gownGrad)" stroke="#fff3c4" stroke-width="1.5"/>
+                  <defs>
+                    <linearGradient id="gownGrad" x1="12" y1="28" x2="52" y2="88" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#bae6fd"/><stop offset="1" stop-color="#2563eb"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div>
+                  <h4 class="font-baroque font-bold text-base liquid-gold-text">LADIES ATTIRE</h4>
+                  <p class="font-editorial text-lg text-sky-100 leading-snug">
+                    Sky Blue or Blue Evening Gown / Cocktail Dress (or Plain Black / Plain White Dress)
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-[#040d21]/75 p-5 border border-[#d4af37]/50 flex items-center gap-4 text-left">
+                <svg class="w-14 h-20 shrink-0" viewBox="0 0 64 96" fill="none">
+                  <circle cx="32" cy="14" r="8" fill="#bae6fd" stroke="#d4af37" stroke-width="1.5"/>
+                  <path d="M18 28 L46 28 L50 56 L42 56 L41 88 L33 88 L32 58 L31 88 L23 88 L22 56 L14 56 Z" fill="url(#suitGrad)" stroke="#fff3c4" stroke-width="1.5"/>
+                  <polygon points="32,28 28,36 32,44 36,36" fill="#fff3c4"/>
+                  <defs>
+                    <linearGradient id="suitGrad" x1="14" y1="28" x2="50" y2="88" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#1d4ed8"/><stop offset="1" stop-color="#081b44"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div>
+                  <h4 class="font-baroque font-bold text-base liquid-gold-text">GENTLEMEN ATTIRE</h4>
+                  <p class="font-editorial text-lg text-sky-100 leading-snug">
+                    Sky Blue or Blue Suit, Long-Sleeve Polo, or Barong (or Plain Black / Plain White)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Scroll Rod & Gold Finials -->
+          <div class="h-4 mx-2 rounded-full bg-gradient-to-r from-[#7a500c] via-[#fff3c4] to-[#7a500c] shadow-lg flex items-center justify-between px-1">
+            <span class="w-6 h-6 -ml-3 rounded-full bg-gradient-to-br from-[#fff3c4] to-[#8a5d10] border border-[#040d21] shadow"></span>
+            <span class="w-6 h-6 -mr-3 rounded-full bg-gradient-to-br from-[#fff3c4] to-[#8a5d10] border border-[#040d21] shadow"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- THE DEBUTANTE'S 18s (18 ROSES, 18 CANDLES & 18 BLUE BILLS ONLY)       -->
+    <!-- ===================================================================== -->
+    <section id="eighteens-court" class="px-4 reveal-palace">
+      <div class="max-w-5xl mx-auto space-y-7">
+        <div class="text-center space-y-1.5">
+          <p class="font-sans text-[11px] font-extrabold uppercase tracking-[0.34em] text-sky-200">
+            ✦ The Royal Court of Honor ✦
+          </p>
+          <h2 class="font-script text-5xl sm:text-7xl crystal-sky-text">The Debutante’s 18s</h2>
+          <p class="font-baroque font-bold text-sm sm:text-lg tracking-[0.22em] liquid-gold-text uppercase">
+            18 ROSES • 18 CANDLES • 18 BLUE BILLS
+          </p>
+        </div>
+
+        <!-- Instant Search Bar + Pavilion Filter Tabs -->
+        <div class="palace-card rounded-3xl p-4 sm:p-6 space-y-4">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-3">
+            <!-- Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 font-sans">
+              <button onclick="setPavilionTab('ALL')" data-ptab="ALL"
+                class="ptab-btn px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] shadow cursor-pointer">
+                All Pavilions
+              </button>
+              <button onclick="setPavilionTab('18 Roses')" data-ptab="18 Roses"
+                class="ptab-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-sky-100 border border-sky-300/35 hover:bg-white/20 cursor-pointer">
+                🌹 18 Roses
+              </button>
+              <button onclick="setPavilionTab('18 Candles')" data-ptab="18 Candles"
+                class="ptab-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-sky-100 border border-sky-300/35 hover:bg-white/20 cursor-pointer">
+                🕯️ 18 Candles
+              </button>
+              <button onclick="setPavilionTab('18 Bills')" data-ptab="18 Bills"
+                class="ptab-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-sky-100 border border-sky-300/35 hover:bg-white/20 cursor-pointer">
+                💎 18 Blue Bills
+              </button>
+            </div>
+
+            <!-- Live Search -->
+            <div class="relative w-full md:w-80">
+              <i data-lucide="search" class="w-4 h-4 text-amber-300 absolute left-4 top-1/2 -translate-y-1/2"></i>
+              <input type="text" id="court-search-box" oninput="renderEighteensPavilions(true)"
+                placeholder="Search your name in 18 Roses, Candles, or Bills..."
+                class="w-full pl-11 pr-4 py-2.5 rounded-full bg-[#040d21]/85 border border-[#d4af37]/65 font-sans text-xs text-white placeholder-sky-200/60 focus:outline-none focus:border-sky-300" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Three Grand Palace Pavilions -->
+        <div id="pavilions-wrapper" class="space-y-8">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="pt-6 text-center space-y-1.5 text-sky-200/75">
+      <p id="footer-brand-name" class="font-script text-4xl sm:text-5xl crystal-sky-text">Aurelia Faye — XVIII</p>
+      <p class="font-sans text-[10px] font-bold tracking-[0.3em] uppercase text-amber-200/80">
+        The Royal Debut • Eighteen Years of Magic
+      </p>
+    </footer>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- FULLSCREEN CRYSTAL PHOTO LIGHTBOX                                       -->
+  <!-- ======================================================================= -->
+  <div id="crystal-lightbox" onclick="closeCrystalLightbox()"
+    class="fixed inset-0 z-50 hidden bg-[#020817]/94 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="relative max-w-2xl w-full palace-card p-4 rounded-3xl border-2 border-[#d4af37]" onclick="event.stopPropagation()">
+      <button onclick="closeCrystalLightbox()"
+        class="absolute -top-11 right-0 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] font-sans text-xs font-extrabold uppercase cursor-pointer">
+        Close ✕
+      </button>
+      <img id="lightbox-photo-el" src="" alt="Crystal Portrait" class="w-full max-h-[75vh] object-contain rounded-2xl bg-[#040d21]" />
+      <p id="lightbox-caption-el" class="font-script text-3xl sm:text-4xl crystal-sky-text text-center pt-3"></p>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- PASSWORD LOGIN MODAL FOR DEBUTANTE STUDIO (`debut18`)                   -->
+  <!-- ======================================================================= -->
+  <div id="studio-login-modal" class="fixed inset-0 z-50 hidden bg-[#020817]/90 backdrop-blur-lg flex items-center justify-center p-4">
+    <div class="palace-card w-full max-w-md rounded-3xl p-7 sm:p-8 text-center space-y-5 border-2 border-[#d4af37]">
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-tr from-[#d4af37] via-[#fff3c4] to-[#9a6b17] text-[#040d21] flex items-center justify-center shadow-xl">
+        <i data-lucide="crown" class="w-8 h-8"></i>
+      </div>
+      <div>
+        <h3 class="font-baroque font-black text-xl liquid-gold-text uppercase">Debutante Royal Studio</h3>
+        <p class="font-sans text-xs text-sky-200/85 mt-1.5 leading-relaxed">
+          Enter the Debutante password to upload your portraits, manage your 18 Roses, 18 Candles & 18 Blue Bills, and export your free public website.
+        </p>
+      </div>
+      <form onsubmit="verifyStudioPassword(event)" class="space-y-3.5">
+        <input type="password" id="studio-pass-input" required placeholder="Enter Password..."
+          class="w-full px-4 py-3 rounded-xl bg-[#040d21]/90 border border-[#d4af37] text-center font-sans text-sm tracking-widest text-white focus:outline-none focus:border-sky-300" />
+        <p class="text-[11px] font-sans text-sky-200">
+          Default password: <code class="bg-sky-500/30 px-2.5 py-0.5 rounded font-bold text-amber-200">debut18</code>
+        </p>
+        <div class="flex gap-2.5 pt-1">
+          <button type="button" onclick="closeStudioLogin()"
+            class="w-1/2 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-sky-100 font-sans text-xs font-bold cursor-pointer">
+            Cancel
+          </button>
+          <button type="submit"
+            class="w-1/2 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#fff3c4] to-[#c59b27] text-[#040d21] font-sans text-xs font-extrabold uppercase tracking-wider cursor-pointer">
+            Unlock Studio
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- DEBUTANTE STUDIO — COMPLETE CRUD & FREE HOSTING EXPORT                  -->
+  <!-- ======================================================================= -->
+  <div id="studio-modal" class="fixed inset-0 z-50 hidden bg-[#020817]/94 backdrop-blur-xl flex items-center justify-center p-2 sm:p-5">
+    <div class="bg-[#040d21] w-full max-w-6xl h-[93vh] rounded-3xl flex flex-col overflow-hidden border-2 border-[#d4af37] shadow-2xl text-sky-50">
+
+      <!-- Top Bar -->
+      <div class="p-4 sm:p-5 bg-gradient-to-r from-[#040d21] via-[#0b2966] to-[#143d8d] border-b border-[#d4af37]/60 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#d4af37] to-[#fff3c4] text-[#040d21] flex items-center justify-center font-bold">👑</span>
+          <div>
+            <h3 class="font-baroque font-bold text-base sm:text-lg liquid-gold-text">Debutante Royal Studio (Full CRUD)</h3>
+            <p class="font-sans text-[11px] text-sky-200">Upload Photos • Edit 18 Roses, Candles & Bills • Export Free Public Website</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="downloadReadyToPublishHtml()"
+            class="px-4 py-2 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#fff3c4] to-[#c59b27] text-[#040d21] font-sans font-extrabold text-xs flex items-center gap-1.5 shadow-lg hover:scale-105 transition cursor-pointer">
+            <span>⬇️ Download Ready-to-Publish HTML</span>
+          </button>
+          <button onclick="closeStudioModal()"
+            class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-sans text-xs font-bold cursor-pointer">
+            Close ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Studio Tabs -->
+      <div class="px-4 pt-3 bg-[#030917] border-b border-[#d4af37]/40 flex gap-2 overflow-x-auto font-sans">
+        <button onclick="switchStudioTab('photos')" data-stab="photos"
+          class="stab-btn px-4 py-2.5 rounded-t-xl text-xs font-extrabold bg-[#d4af37] text-[#040d21] cursor-pointer whitespace-nowrap">
+          📸 Tab 1: Photos & Hero Portrait
+        </button>
+        <button onclick="switchStudioTab('eighteens')" data-stab="eighteens"
+          class="stab-btn px-4 py-2.5 rounded-t-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer whitespace-nowrap">
+          🌹 Tab 2: 18 Roses, Candles & Bills
+        </button>
+        <button onclick="switchStudioTab('details')" data-stab="details"
+          class="stab-btn px-4 py-2.5 rounded-t-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer whitespace-nowrap">
+          🏰 Tab 3: Debutante & Location Details
+        </button>
+        <button onclick="switchStudioTab('publish')" data-stab="publish"
+          class="stab-btn px-4 py-2.5 rounded-t-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer whitespace-nowrap">
+          🌐 Tab 4: Publish Free Public Website
+        </button>
+      </div>
+
+      <!-- Studio Scrollable Workspace -->
+      <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6 font-sans">
+
+        <!-- TAB 1: PHOTOS & HERO PORTRAIT CRUD -->
+        <div id="spanel-photos" class="spanel space-y-5">
+          <div class="bg-[#081b44]/85 rounded-2xl p-4 sm:p-5 border border-[#d4af37]/50 space-y-4">
+            <h4 class="font-bold text-sm text-amber-200">Upload Hero Portrait or Multiple Gallery Photos</h4>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-3.5 rounded-xl bg-[#040d21]/75 border border-sky-400/35 space-y-2">
+                <label class="block text-[11px] font-extrabold uppercase text-amber-300">👑 Upload Main Hero Portrait</label>
+                <input type="file" accept="image/*" onchange="handleHeroFileUpload(event)"
+                  class="w-full text-xs text-sky-100 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-[#d4af37] file:text-[#040d21] file:font-bold cursor-pointer" />
+                <p class="text-[11px] text-sky-200/75">Replaces the center portrait inside the triple-ring gold astrolabe.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#040d21]/75 border border-sky-400/35 space-y-2">
+                <label class="block text-[11px] font-extrabold uppercase text-sky-300">🖼️ Upload Multiple Gallery Photos</label>
+                <input type="file" accept="image/*" multiple onchange="handleMultiGalleryUpload(event)"
+                  class="w-full text-xs text-sky-100 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-sky-400 file:text-[#040d21] file:font-bold cursor-pointer" />
+                <p class="text-[11px] text-sky-200/75">Select 1 or more pictures at once—auto-compressed & saved!</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="studio-photo-list" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+        </div>
+
+        <!-- TAB 2: 18 ROSES, 18 CANDLES & 18 BILLS FULL CRUD -->
+        <div id="spanel-eighteens" class="spanel hidden space-y-5">
+          <!-- Sub-Tabs -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex gap-2">
+              <button onclick="switchCrudCategory('18 Roses')" data-ccat="18 Roses"
+                class="ccat-btn px-4 py-2 rounded-xl text-xs font-extrabold bg-[#d4af37] text-[#040d21] cursor-pointer">
+                🌹 18 Roses (<span id="count-roses">0</span>)
+              </button>
+              <button onclick="switchCrudCategory('18 Candles')" data-ccat="18 Candles"
+                class="ccat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer">
+                🕯️ 18 Candles (<span id="count-candles">0</span>)
+              </button>
+              <button onclick="switchCrudCategory('18 Bills')" data-ccat="18 Bills"
+                class="ccat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer">
+                💎 18 Blue Bills (<span id="count-bills">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <!-- Add New Entry Bar -->
+          <form onsubmit="addNewEighteenItem(event)" class="bg-[#081b44]/85 rounded-2xl p-4 border border-[#d4af37]/50 grid sm:grid-cols-[1fr_1fr_auto] gap-3 items-end">
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Full Name *</label>
+              <input type="text" id="new-item-name" required placeholder="e.g., Don Ricardo Montemayor"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Role / Relationship Subtitle</label>
+              <input type="text" id="new-item-role" placeholder="e.g., Beloved Father • First Dance"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+            </div>
+            <button type="submit"
+              class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] text-xs font-extrabold uppercase tracking-wider cursor-pointer">
+              + Add to List
+            </button>
+          </form>
+
+          <!-- Reorderable & Inline Editable List -->
+          <div id="studio-crud-list" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB 3: DEBUTANTE & LOCATION DETAILS -->
+        <div id="spanel-details" class="spanel hidden">
+          <div class="bg-[#081b44]/85 rounded-2xl p-5 sm:p-6 border border-[#d4af37]/50 space-y-4">
+            <h4 class="font-bold text-sm text-amber-200">Edit Debutante Name, Venue Location, Dress Code Note & Password</h4>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Debutante Name</label>
+                <input type="text" id="cfg-name" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Debut Date & Time</label>
+                <input type="datetime-local" id="cfg-datetime" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Venue Name</label>
+                <input type="text" id="cfg-venue" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Complete Address</label>
+                <input type="text" id="cfg-address" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Google Maps URL (Auto-updates QR Code)</label>
+                <input type="text" id="cfg-mapurl" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-amber-300 mb-1">Studio Password</label>
+                <input type="text" id="cfg-password" class="w-full px-3.5 py-2.5 rounded-xl bg-amber-500/20 border border-amber-300 text-xs font-bold text-amber-200" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-[11px] font-bold uppercase text-sky-300 mb-1">Dress Code Message</label>
+                <input type="text" id="cfg-dressnote" class="w-full px-3.5 py-2.5 rounded-xl bg-[#040d21]/90 border border-sky-400/40 text-xs text-white" />
+              </div>
+            </div>
+            <button onclick="saveConfigurationDetails()"
+              class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] text-xs font-extrabold uppercase tracking-wider cursor-pointer">
+              Save All Details
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 4: PUBLISH FREE PUBLIC WEBSITE & BACKUP -->
+        <div id="spanel-publish" class="spanel hidden space-y-5">
+          <div class="bg-[#081b44]/85 rounded-2xl p-6 border border-[#d4af37]/50 space-y-4">
+            <h4 class="font-baroque font-bold text-lg liquid-gold-text">Publish Your Debut Website Online for Free</h4>
+            <p class="text-xs text-sky-100 leading-relaxed">
+              Every photo you uploaded and every name in your <strong>18 Roses, 18 Candles, and 18 Blue Bills</strong> is baked directly into a single standalone HTML file when you click the button below:
+            </p>
+            <div class="grid sm:grid-cols-3 gap-3 text-xs">
+              <div class="p-3.5 rounded-xl bg-[#040d21]/80 border border-sky-400/30">
+                <p class="font-bold text-amber-200 mb-1">Step 1: Download HTML</p>
+                <p class="text-sky-200/80">Click <strong>"Download Ready-to-Publish HTML"</strong> to save your complete website file.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#040d21]/80 border border-sky-400/30">
+                <p class="font-bold text-amber-200 mb-1">Step 2: Drag & Drop Free</p>
+                <p class="text-sky-200/80">Upload it free on <strong>Netlify Drop (app.netlify.com/drop)</strong>, <strong>Vercel</strong>, or <strong>GitHub Pages</strong>.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#040d21]/80 border border-sky-400/30">
+                <p class="font-bold text-amber-200 mb-1">Step 3: Share Link</p>
+                <p class="text-sky-200/80">Send the live public link on Messenger, IG, or TikTok to all your guests!</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button onclick="downloadReadyToPublishHtml()"
+                class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#fff3c4] to-[#c59b27] text-[#040d21] text-xs font-extrabold uppercase tracking-wider shadow-lg cursor-pointer">
+                ⬇️ Download Ready-to-Publish HTML
+              </button>
+              <button onclick="exportJsonBackup()"
+                class="px-5 py-3 rounded-xl bg-sky-400/20 border border-sky-300/50 text-sky-100 text-xs font-bold cursor-pointer">
+                📦 Export JSON Backup
+              </button>
+              <label class="px-5 py-3 rounded-xl bg-white/10 border border-white/25 text-sky-100 text-xs font-bold cursor-pointer">
+                📂 Restore JSON Backup
+                <input type="file" accept=".json" onchange="importJsonBackup(event)" class="hidden" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="royal-toast" class="fixed bottom-5 right-5 z-50 translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-[#040d21] text-sky-50 px-5 py-3 rounded-2xl border border-[#d4af37] shadow-2xl font-sans text-xs font-bold flex items-center gap-2">
+      <span class="text-amber-300">✦</span>
+      <span id="royal-toast-msg">Updated!</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- COMPLETE APPLICATION LOGIC: SVG ARTWORKS, STORAGE, CRUD & 3D ENGINE     -->
+  <!-- ======================================================================= -->
+  <script>
+    // Bespoke Illustrated SVG Royal Portraits (Zero external broken image URLs!)
+    function makeBespokeRoyalSvg(title, subtitle, accent1, accent2, variant = 1) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+          <defs>
+            <radialGradient id="bg${variant}" cx="50%" cy="35%" r="70%">
+              <stop offset="0%" stop-color="${accent1}"/>
+              <stop offset="55%" stop-color="${accent2}"/>
+              <stop offset="100%" stop-color="#040d21"/>
+            </radialGradient>
+            <linearGradient id="gold${variant}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8a5d10"/>
+              <stop offset="35%" stop-color="#fff3c4"/>
+              <stop offset="70%" stop-color="#d4af37"/>
+              <stop offset="100%" stop-color="#7a500c"/>
+            </linearGradient>
+            <linearGradient id="gown${variant}" x1="50%" y1="0%" x2="50%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="40%" stop-color="#bae6fd"/>
+              <stop offset="100%" stop-color="#2563eb"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="1000" fill="url(#bg${variant})"/>
+          <!-- Palace Arch & Chandelier Rays -->
+          <path d="M120 960 V360 C120 170, 680 170, 680 360 V960" fill="none" stroke="url(#gold${variant})" stroke-width="5" opacity="0.65"/>
+          <path d="M145 960 V370 C145 205, 655 205, 655 370 V960" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-dasharray="8 8" opacity="0.45"/>
+          <circle cx="400" cy="340" r="190" fill="#bae6fd" opacity="0.18"/>
+          <!-- Royal Tiara Crown -->
+          <path d="M335 235 L355 195 L378 222 L400 178 L422 222 L445 195 L465 235 Z" fill="url(#gold${variant})" stroke="#ffffff" stroke-width="2"/>
+          <circle cx="400" cy="174" r="7" fill="#7dd3fc"/>
+          <!-- Debutante Couture Gown Silhouette -->
+          <circle cx="400" cy="295" r="46" fill="#fde68a" opacity="0.9"/>
+          <path d="M368 352 Q400 375 432 352 L455 465 L345 465 Z" fill="url(#gown${variant})" stroke="url(#gold${variant})" stroke-width="3"/>
+          <path d="M345 465 C240 620, 175 790, 150 940 L650 940 C625 790, 560 620, 455 465 Z" fill="url(#gown${variant})" stroke="url(#gold${variant})" stroke-width="4"/>
+          <path d="M400 465 C375 630, 355 780, 340 940 M400 465 C425 630, 445 780, 460 940" stroke="#ffffff" stroke-width="2" opacity="0.55"/>
+          <!-- Sparkles -->
+          <g fill="#fff3c4">
+            <circle cx="230" cy="290" r="4"/><circle cx="570" cy="310" r="5"/><circle cx="270" cy="520" r="3.5"/><circle cx="540" cy="550" r="4"/>
+          </g>
+          <!-- Editorial Caption Plate -->
+          <rect x="170" y="830" width="460" height="92" rx="20" fill="#040d21" fill-opacity="0.82" stroke="url(#gold${variant})" stroke-width="2.5"/>
+          <text x="400" y="872" text-anchor="middle" fill="#fff3c4" font-family="Georgia, serif" font-size="26" font-weight="bold" letter-spacing="3">${title}</text>
+          <text x="400" y="904" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="14" letter-spacing="4">${subtitle}</text>
+        </svg>
+      `;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    const DEFAULT_STATE = {
+      settings: {
+        name: "Aurelia Faye",
+        dateTime: "2026-07-18T17:00",
+        venue: "THE CRYSTAL SAPPHIRE BALLROOM",
+        address: "Grand Ayala Avenue Pavilion, Makati City, Metro Manila",
+        mapUrl: "https://maps.google.com/?q=Ayala+Avenue+Makati",
+        dressNote: "All guests are required to wear Sky Blue or Blue formal/semi-formal attire. Or Plain Black / Plain White if blue attire is unavailable.",
+        password: "debut18"
+      },
+      photos: [
+        { id: "p_hero", url: makeBespokeRoyalSvg("AURELIA FAYE", "THE ROYAL PORTRAIT • XVIII", "#38bdf8", "#143d8d", 1), caption: "The Royal Coronation Portrait", isHero: true },
+        { id: "p_2", url: makeBespokeRoyalSvg("SKY BLUE BALLGOWN", "PRE-DEBUT EDITORIAL I", "#7dd3fc", "#1d4ed8", 2), caption: "Cinderella Ballroom Dream", isHero: false },
+        { id: "p_3", url: makeBespokeRoyalSvg("SAPPHIRE GRACE", "PRE-DEBUT EDITORIAL II", "#60a5fa", "#0f2e7a", 3), caption: "Eighteen Years of Radiance", isHero: false },
+        { id: "p_4", url: makeBespokeRoyalSvg("CRYSTAL TIARA", "PRE-DEBUT EDITORIAL III", "#bae6fd", "#1e40af", 4), caption: "Starlight Waltz in Blue", isHero: false },
+        { id: "p_5", url: makeBespokeRoyalSvg("EIGHTEEN WISHES", "PRE-DEBUT EDITORIAL IV", "#93c5fd", "#0b2966", 5), caption: "Midnight Palace Elegance", isHero: false }
+      ],
+      eighteens: [
+        // 18 ROSES (1-18)
+        { id: "r1", category: "18 Roses", name: "Don Ricardo Montemayor", role: "Beloved Father • First Dance" },
+        { id: "r2", category: "18 Roses", name: "Gabriel Rafael Montemayor", role: "Eldest Brother" },
+        { id: "r3", category: "18 Roses", name: "Miguel Lorenzo Montemayor", role: "Brother" },
+        { id: "r4", category: "18 Roses", name: "Lolo Antonio Del Rosario", role: "Dearest Grandfather" },
+        { id: "r5", category: "18 Roses", name: "Tito Eduardo Villafuerte", role: "Beloved Uncle" },
+        { id: "r6", category: "18 Roses", name: "Ninong Sebastian Castro", role: "Godfather" },
+        { id: "r7", category: "18 Roses", name: "Nathaniel Cruz", role: "Cousin" },
+        { id: "r8", category: "18 Roses", name: "Alexander Gabriel Lim", role: "Cousin" },
+        { id: "r9", category: "18 Roses", name: "Julian Alfonso Reyes", role: "Childhood Best Friend" },
+        { id: "r10", category: "18 Roses", name: "Christian Paolo Santos", role: "Elementary Classmate" },
+        { id: "r11", category: "18 Roses", name: "Dominic Xavier Tan", role: "High School Friend" },
+        { id: "r12", category: "18 Roses", name: "Enzo Matteo Mendoza", role: "Varsity Teammate" },
+        { id: "r13", category: "18 Roses", name: "Rafael Joaquin Soriano", role: "Close Friend" },
+        { id: "r14", category: "18 Roses", name: "Carlos Miguel Aquino", role: "Confidant" },
+        { id: "r15", category: "18 Roses", name: "Adrian Francis Gomez", role: "Friend" },
+        { id: "r16", category: "18 Roses", name: "Marco Antonio Navarro", role: "Friend" },
+        { id: "r17", category: "18 Roses", name: "Lucas Emmanuel Bautista", role: "Dearest Friend" },
+        { id: "r18", category: "18 Roses", name: "Prince Daniel Alcantara", role: "Royal Escort • Last Dance" },
+
+        // 18 CANDLES (1-18)
+        { id: "c1", category: "18 Candles", name: "Doña Clarissa Montemayor", role: "Loving Mother • First Light" },
+        { id: "c2", category: "18 Candles", name: "Lola Esperanza Del Rosario", role: "Dearest Grandmother" },
+        { id: "c3", category: "18 Candles", name: "Ate Isabella Montemayor", role: "Sister" },
+        { id: "c4", category: "18 Candles", name: "Tita Victoria Villafuerte", role: "Beloved Aunt" },
+        { id: "c5", category: "18 Candles", name: "Ninang Genevieve Castro", role: "Godmother" },
+        { id: "c6", category: "18 Candles", name: "Sophia Camille Cruz", role: "Cousin" },
+        { id: "c7", category: "18 Candles", name: "Gabrielle Therese Lim", role: "Cousin" },
+        { id: "c8", category: "18 Candles", name: "Hannah Beatrice Reyes", role: "Soul Sister & Best Friend" },
+        { id: "c9", category: "18 Candles", name: "Patricia Nicole Santos", role: "Childhood Best Friend" },
+        { id: "c10", category: "18 Candles", name: "Bianca Margarita Tan", role: "High School Bestie" },
+        { id: "c11", category: "18 Candles", name: "Chloe Francesca Mendoza", role: "Classmate" },
+        { id: "c12", category: "18 Candles", name: "Samantha Denise Soriano", role: "Close Friend" },
+        { id: "c13", category: "18 Candles", name: "Andrea Louise Aquino", role: "Sisterhood" },
+        { id: "c14", category: "18 Candles", name: "Katrina Mae Gomez", role: "Friend" },
+        { id: "c15", category: "18 Candles", name: "Valerie Anne Navarro", role: "Friend" },
+        { id: "c16", category: "18 Candles", name: "Danielle Rose Bautista", role: "Friend" },
+        { id: "c17", category: "18 Candles", name: "Michaela Grace Alcantara", role: "Dearest Friend" },
+        { id: "c18", category: "18 Candles", name: "Celestine Marie Villanueva", role: "Maid of Honor • 18th Wish" },
+
+        // 18 BILLS (1-18)
+        { id: "b1", category: "18 Bills", name: "Lolo Antonio & Lola Esperanza", role: "Grandparents' Royal Blessing" },
+        { id: "b2", category: "18 Bills", name: "Ninong Arthur & Ninang Evelyn", role: "Principal Sponsors" },
+        { id: "b3", category: "18 Bills", name: "Tito Fernando & Tita Carmela", role: "Uncle & Aunt" },
+        { id: "b4", category: "18 Bills", name: "Ninong Roberto & Ninang Celeste", role: "Godparents" },
+        { id: "b5", category: "18 Bills", name: "Dr. Manuel & Dra. Teresa Sy", role: "Family Benefactors" },
+        { id: "b6", category: "18 Bills", name: "Atty. Gregorio & Mrs. Elena Co", role: "Family Friends" },
+        { id: "b7", category: "18 Bills", name: "Engr. Benjamin & Mrs. Lourdes Ong", role: "Sponsors" },
+        { id: "b8", category: "18 Bills", name: "Ninong Hector & Ninang Rosario", role: "Godparents" },
+        { id: "b9", category: "18 Bills", name: "Tito Leandro & Tita Jocelyn", role: "Uncle & Aunt" },
+        { id: "b10", category: "18 Bills", name: "Mr. Victor & Mrs. Corazon Chua", role: "Family Friends" },
+        { id: "b11", category: "18 Bills", name: "Ninang Marisol & Tito Ramon", role: "Godmother & Uncle" },
+        { id: "b12", category: "18 Bills", name: "Mr. Alfonso & Mrs. Josefina Uy", role: "Sponsors" },
+        { id: "b13", category: "18 Bills", name: "Tita Bernadette Del Rosario", role: "Beloved Aunt" },
+        { id: "b14", category: "18 Bills", name: "Ninong Edgardo & Ninang Sylvia", role: "Godparents" },
+        { id: "b15", category: "18 Bills", name: "Mr. Orlando & Mrs. Milagros Go", role: "Family Friends" },
+        { id: "b16", category: "18 Bills", name: "Tito Severino & Tita Aurora", role: "Uncle & Aunt" },
+        { id: "b17", category: "18 Bills", name: "Ninong Teodoro & Ninang Pilar", role: "Godparents" },
+        { id: "b18", category: "18 Bills", name: "Don Ricardo & Doña Clarissa", role: "Parents' Crown Treasury" }
+      ]
+    };
+
+    const BAKED_DATA = window.__BAKED_ROYAL_DEBUT__ || null;
+    const DB_NAME = "RoyalDebutPalaceDB_v2";
+    const STORE_NAME = "debutStore";
+    const LS_KEY = "royal_debut_state_v2";
+
+    let state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let studioUnlocked = false;
+    let activePavilionTab = "ALL";
+    let activeCrudCat = "18 Roses";
+    let coverflowIndex = 0;
+
+    // =========================================================================
+    // HYBRID INDEXEDDB + LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    function getIDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => req.result.createObjectStore(STORE_NAME);
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function loadPersistentData() {
+      if (BAKED_DATA) {
+        state = BAKED_DATA;
+        return;
+      }
+      try {
+        const db = await getIDB();
+        const tx = db.transaction(STORE_NAME, "readonly");
+        const getReq = tx.objectStore(STORE_NAME).get("data");
+        const idbResult = await new Promise(res => {
+          getReq.onsuccess = () => res(getReq.result);
+          getReq.onerror = () => res(null);
+        });
+        if (idbResult && idbResult.settings) {
+          state = idbResult;
+          return;
+        }
+      } catch (e) {}
+      try {
+        const raw = localStorage.getItem(LS_KEY);
+        if (raw) state = JSON.parse(raw);
+      } catch (e) {}
+    }
+
+    async function savePersistentData() {
+      try {
+        const db = await getIDB();
+        const tx = db.transaction(STORE_NAME, "readwrite");
+        tx.objectStore(STORE_NAME).put(state, "data");
+      } catch (e) {}
+      try {
+        localStorage.setItem(LS_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // HIGH-RES IMAGE COMPRESSION
+    // =========================================================================
+    function compressToHighResDataURL(file, maxDim = 1080, quality = 0.84) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement("canvas");
+            let w = img.width, h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+              else { w = Math.round((w * maxDim) / h); h = maxDim; }
+            }
+            canvas.width = w;
+            canvas.height = h;
+            canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.onerror = reject;
+          img.src = ev.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // =========================================================================
+    // RENDER MAIN PALACE UI
+    // =========================================================================
+    function renderAllPalaceUI() {
+      renderSettingsAndQR();
+      renderHeroAndCoverflow();
+      renderEighteensPavilions(false);
+      renderStudioPhotos();
+      renderStudioCrudList();
+    }
+
+    function renderSettingsAndQR() {
+      const s = state.settings;
+      document.title = `${s.name} — The Royal Debut (XVIII)`;
+      document.getElementById("nav-brand-title").textContent = `${s.name} — XVIII`;
+      document.getElementById("gate-subtitle-name").textContent = `${s.name.toUpperCase()} — XVIII`;
+      document.getElementById("hero-debutante-name").textContent = s.name;
+      document.getElementById("footer-brand-name").textContent = `${s.name} — XVIII`;
+      document.getElementById("venue-title").textContent = s.venue;
+      document.getElementById("venue-address-text").textContent = s.address;
+      document.getElementById("venue-maps-btn").href = s.mapUrl;
+      document.getElementById("dress-code-note-text").innerHTML = escapeHtml(s.dressNote);
+
+      const dt = new Date(s.dateTime);
+      if (!isNaN(dt.getTime())) {
+        const dateStr = dt.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+        const timeStr = dt.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+        document.getElementById("hero-date-badge").textContent = `${dateStr} • ${timeStr}`;
+        document.getElementById("venue-datetime-text").textContent = `${dateStr} • Program Starts ${timeStr}`;
+      }
+
+      // Generate Live QR Code via QRCode.js
+      const qrBox = document.getElementById("venue-qrcode-box");
+      qrBox.innerHTML = "";
+      if (window.QRCode) {
+        new QRCode(qrBox, {
+          text: s.mapUrl || "https://maps.google.com",
+          width: 136,
+          height: 136,
+          colorDark: "#081b44",
+          colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.M
+        });
+      }
+
+      // Populate Tab 3 form inputs
+      document.getElementById("cfg-name").value = s.name;
+      document.getElementById("cfg-datetime").value = s.dateTime;
+      document.getElementById("cfg-venue").value = s.venue;
+      document.getElementById("cfg-address").value = s.address;
+      document.getElementById("cfg-mapurl").value = s.mapUrl;
+      document.getElementById("cfg-password").value = s.password;
+      document.getElementById("cfg-dressnote").value = s.dressNote;
+    }
+
+    // =========================================================================
+    // 3D COVERFLOW CAROUSEL & HERO PORTRAIT
+    // =========================================================================
+    function renderHeroAndCoverflow() {
+      const photos = state.photos.length ? state.photos : DEFAULT_STATE.photos;
+      const hero = photos.find(p => p.isHero) || photos[0];
+      document.getElementById("hero-main-img").src = hero.url;
+
+      if (coverflowIndex >= photos.length) coverflowIndex = 0;
+      const stage = document.getElementById("coverflow-container");
+      stage.innerHTML = photos.map((p, idx) => {
+        let offset = idx - coverflowIndex;
+        if (offset > Math.floor(photos.length / 2)) offset -= photos.length;
+        if (offset < -Math.floor(photos.length / 2)) offset += photos.length;
+
+        const abs = Math.abs(offset);
+        const visible = abs <= 2;
+        const tx = offset * 185;
+        const tz = -abs * 130;
+        const ry = offset * -24;
+        const scale = abs === 0 ? 1 : abs === 1 ? 0.82 : 0.66;
+        const zIndex = 20 - abs;
+        const opacity = visible ? (abs === 0 ? 1 : abs === 1 ? 0.82 : 0.45) : 0;
+
+        return `
+          <div onclick="${abs === 0 ? `openCrystalLightbox(${idx})` : `goToCoverflow(${idx})`}"
+            style="transform: translate(-50%, -50%) translateX(${tx}px) translateZ(${tz}px) rotateY(${ry}deg) scale(${scale}); z-index: ${zIndex}; opacity: ${opacity}; pointer-events: ${visible ? 'auto' : 'none'};"
+            class="coverflow-item w-56 sm:w-68 p-2.5 rounded-3xl palace-card border-2 border-[#d4af37] cursor-pointer">
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[#040d21]">
+              <img src="${p.url}" alt="${escapeAttr(p.caption)}" class="w-full h-full object-cover" />
+            </div>
+            <p class="font-script text-2xl sm:text-3xl crystal-sky-text text-center pt-2 truncate px-1">
+              ${escapeHtml(p.caption)}
+            </p>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("coverflow-indicator").textContent = `Portrait ${coverflowIndex + 1} of ${photos.length}`;
+    }
+
+    function shiftCoverflow(dir) {
+      const len = state.photos.length || 1;
+      coverflowIndex = (coverflowIndex + dir + len) % len;
+      renderHeroAndCoverflow();
+    }
+
+    function goToCoverflow(idx) {
+      coverflowIndex = idx;
+      renderHeroAndCoverflow();
+    }
+
+    function openCrystalLightbox(idx) {
+      const p = state.photos[idx];
+      if (!p) return;
+      document.getElementById("lightbox-photo-el").src = p.url;
+      document.getElementById("lightbox-caption-el").textContent = p.caption;
+      document.getElementById("crystal-lightbox").classList.remove("hidden");
+    }
+    function closeCrystalLightbox() {
+      document.getElementById("crystal-lightbox").classList.add("hidden");
+    }
+
+    // =========================================================================
+    // THE DEBUTANTE'S 18s (18 ROSES, 18 CANDLES, 18 BLUE BILLS)
+    // =========================================================================
+    function setPavilionTab(tab) {
+      activePavilionTab = tab;
+      document.querySelectorAll(".ptab-btn").forEach(btn => {
+        btn.className = btn.dataset.ptab === tab
+          ? "ptab-btn px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-[#d4af37] to-[#fff3c4] text-[#040d21] shadow cursor-pointer"
+          : "ptab-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-sky-100 border border-sky-300/35 hover:bg-white/20 cursor-pointer";
+      });
+      renderEighteensPavilions(false);
+    }
+
+    function renderEighteensPavilions(scrollToFirstMatch = false) {
+      const query = (document.getElementById("court-search-box").value || "").toLowerCase().trim();
+      const pavilions = [
+        {
+          id: "pavilion-roses",
+          cat: "18 Roses",
+          title: "The 18 Roses",
+          subtitle: "Eighteen Gentlemen • Eighteen Dances of Honor",
+          badgeType: "rose"
+        },
+        {
+          id: "pavilion-candles",
+          cat: "18 Candles",
+          title: "The 18 Candles",
+          subtitle: "Eighteen Ladies • Eighteen Guiding Lights & Wishes",
+          badgeType: "candle"
+        },
+        {
+          id: "pavilion-bills",
+          cat: "18 Bills",
+          title: "The 18 Blue Bills",
+          subtitle: "Eighteen Royal Sponsors • Blessings of Prosperity",
+          badgeType: "bill"
+        }
+      ];
+
+      const visiblePavilions = activePavilionTab === "ALL"
+        ? pavilions
+        : pavilions.filter(p => p.cat === activePavilionTab);
+
+      const wrapper = document.getElementById("pavilions-wrapper");
+      wrapper.innerHTML = visiblePavilions.map(pav => {
+        const allInCat = state.eighteens.filter(x => x.category === pav.cat);
+        const filtered = query
+          ? allInCat.filter(x => x.name.toLowerCase().includes(query) || (x.role || "").toLowerCase().includes(query))
+          : allInCat;
+
+        const emblemSvg = pav.badgeType === "rose"
+          ? `<svg class="w-10 h-10" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#0b2966" stroke="#d4af37" stroke-width="2"/><circle cx="24" cy="22" r="10" fill="#38bdf8"/><circle cx="20" cy="20" r="6" fill="#bae6fd"/><circle cx="28" cy="20" r="6" fill="#7dd3fc"/><path d="M24 32 V40" stroke="#fff3c4" stroke-width="2"/></svg>`
+          : pav.badgeType === "candle"
+          ? `<svg class="w-10 h-10" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#0b2966" stroke="#d4af37" stroke-width="2"/><rect x="20" y="21" width="8" height="18" rx="2" fill="#e0f2fe" stroke="#d4af37" stroke-width="1.2"/><path class="animate-flicker-flame" style="transform-origin:24px 16px;" d="M24 9 C27 14, 27 18, 24 20 C21 18, 21 14, 24 9 Z" fill="#fff3c4"/></svg>`
+          : `<svg class="w-10 h-10" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#0b2966" stroke="#d4af37" stroke-width="2"/><path d="M14 28 L17 17 L24 23 L31 17 L34 28 Z" fill="#d4af37" stroke="#fff3c4" stroke-width="1.2"/><rect x="14" y="30" width="20" height="4" rx="2" fill="#38bdf8"/></svg>`;
+
+        return `
+          <div id="${pav.id}" class="palace-card rounded-3xl p-5 sm:p-8 space-y-6 border-2 border-[#d4af37]/70">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 border-b border-[#d4af37]/40 pb-4 text-center sm:text-left">
+              <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                ${emblemSvg}
+                <div>
+                  <h3 class="font-script text-4xl sm:text-5xl crystal-sky-text leading-none">${pav.title}</h3>
+                  <p class="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-amber-200 mt-1">${pav.subtitle}</p>
+                </div>
+              </div>
+              <span class="px-3.5 py-1 rounded-full bg-[#040d21]/85 border border-[#d4af37]/60 font-sans text-xs font-extrabold text-sky-200">
+                ${filtered.length} Honorees
+              </span>
+            </div>
+
+            ${filtered.length ? `
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                ${filtered.map(item => {
+                  const realNumber = allInCat.findIndex(x => x.id === item.id) + 1;
+                  const isMatch = query.length > 0;
+                  return `
+                    <div class="court-guest-item flex items-center gap-3 p-3.5 rounded-2xl ${isMatch ? 'bg-sky-400/25 border-2 border-amber-300 shadow-[0_0_24px_rgba(255,243,196,0.45)]' : 'bg-[#040d21]/75 border border-[#d4af37]/40 hover:border-sky-300'} transition">
+                      <!-- Numbered Wax-Seal / Crystal Medallion -->
+                      <div class="w-10 h-10 shrink-0 rounded-full bg-gradient-to-br from-[#fff3c4] via-[#d4af37] to-[#8a5d10] p-0.5 shadow">
+                        <div class="w-full h-full rounded-full bg-[#081b44] flex items-center justify-center font-baroque font-black text-xs text-amber-200">
+                          ${String(realNumber).padStart(2, "0")}
+                        </div>
+                      </div>
+                      <div class="min-w-0">
+                        <p class="font-editorial font-bold text-lg sm:text-xl text-white truncate leading-tight">
+                          ${escapeHtml(item.name)}
+                        </p>
+                        ${item.role ? `<p class="font-sans text-[10px] font-semibold uppercase tracking-wider text-sky-300/90 truncate mt-0.5">${escapeHtml(item.role)}</p>` : ''}
+                      </div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            ` : `
+              <p class="text-center font-editorial italic text-xl text-sky-200/65 py-4">
+                No matching name in ${pav.title}.
+              </p>
+            `}
+          </div>
+        `;
+      }).join("");
+
+      if (scrollToFirstMatch && query.length >= 2) {
+        const firstHit = document.querySelector(".court-guest-item");
+        if (firstHit) firstHit.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    // =========================================================================
+    // STUDIO AUTH & TABS
+    // =========================================================================
+    function openStudioLogin() {
+      if (studioUnlocked) {
+        document.getElementById("studio-modal").classList.remove("hidden");
+        return;
+      }
+      document.getElementById("studio-login-modal").classList.remove("hidden");
+    }
+    function closeStudioLogin() {
+      document.getElementById("studio-login-modal").classList.add("hidden");
+    }
+    function verifyStudioPassword(e) {
+      e.preventDefault();
+      const entered = document.getElementById("studio-pass-input").value.trim();
+      if (entered === (state.settings.password || "debut18")) {
+        studioUnlocked = true;
+        closeStudioLogin();
+        document.getElementById("studio-modal").classList.remove("hidden");
+        showRoyalToast("Welcome to the Debutante Royal Studio!");
+      } else {
+        showRoyalToast("Incorrect password! Default password is 'debut18'.");
+      }
+    }
+    function closeStudioModal() {
+      document.getElementById("studio-modal").classList.add("hidden");
+    }
+    function switchStudioTab(tab) {
+      document.querySelectorAll(".spanel").forEach(el => el.classList.add("hidden"));
+      document.getElementById("spanel-" + tab).classList.remove("hidden");
+      document.querySelectorAll(".stab-btn").forEach(btn => {
+        btn.className = btn.dataset.stab === tab
+          ? "stab-btn px-4 py-2.5 rounded-t-xl text-xs font-extrabold bg-[#d4af37] text-[#040d21] cursor-pointer whitespace-nowrap"
+          : "stab-btn px-4 py-2.5 rounded-t-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer whitespace-nowrap";
+      });
+    }
+
+    // =========================================================================
+    // TAB 1: PHOTOS & HERO PORTRAIT CRUD
+    // =========================================================================
+    async function handleHeroFileUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      showRoyalToast("Optimizing Hero Portrait...");
+      const dataUrl = await compressToHighResDataURL(file, 1100, 0.85);
+      state.photos = state.photos.map(p => ({ ...p, isHero: false }));
+      state.photos.unshift({
+        id: "ph_" + Date.now(),
+        url: dataUrl,
+        caption: `${state.settings.name} — Royal Portrait`,
+        isHero: true
+      });
+      coverflowIndex = 0;
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      renderStudioPhotos();
+      showRoyalToast("Hero Portrait updated!");
+    }
+
+    async function handleMultiGalleryUpload(e) {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      showRoyalToast(`Uploading ${files.length} portrait(s)...`);
+      for (const f of files) {
+        const dataUrl = await compressToHighResDataURL(f, 1000, 0.82);
+        state.photos.push({
+          id: "ph_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
+          url: dataUrl,
+          caption: f.name.replace(/\.[^/.]+$/, "") || "Royal Moment",
+          isHero: false
+        });
+      }
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      renderStudioPhotos();
+      showRoyalToast("Gallery photos saved!");
+    }
+
+    function renderStudioPhotos() {
+      document.getElementById("studio-photo-list").innerHTML = state.photos.map((p, idx) => `
+        <div class="rounded-2xl bg-[#081b44]/85 border border-[#d4af37]/50 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5]">
+            <img src="${p.url}" class="w-full h-full object-cover" />
+            ${p.isHero ? `<span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-[#d4af37] text-[#040d21] text-[10px] font-extrabold uppercase shadow">👑 Hero Portrait</span>` : ''}
+          </div>
+          <div class="p-2.5 space-y-2 flex-1 flex flex-col justify-between">
+            <input type="text" value="${escapeAttr(p.caption)}" onchange="updatePhotoCaption('${p.id}', this.value)"
+              class="w-full px-2.5 py-1.5 rounded-lg bg-[#040d21]/90 border border-sky-400/35 text-[11px] text-white" />
+            <div class="grid grid-cols-4 gap-1">
+              <button onclick="movePhotoOrder(${idx}, -1)" title="Move Left" class="py-1 rounded bg-white/10 hover:bg-white/20 text-[10px] font-bold cursor-pointer">◀</button>
+              <button onclick="movePhotoOrder(${idx}, 1)" title="Move Right" class="py-1 rounded bg-white/10 hover:bg-white/20 text-[10px] font-bold cursor-pointer">▶</button>
+              <button onclick="setPhotoAsHero('${p.id}')" title="Set as Hero" class="py-1 rounded bg-amber-400/25 text-amber-200 text-[10px] font-bold cursor-pointer">👑</button>
+              <button onclick="deleteStudioPhoto('${p.id}')" title="Delete" class="py-1 rounded bg-rose-500/25 text-rose-200 text-[10px] font-bold cursor-pointer">🗑️</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function updatePhotoCaption(id, newCap) {
+      const p = state.photos.find(x => x.id === id);
+      if (p) p.caption = newCap.trim() || "Royal Portrait";
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      showRoyalToast("Caption updated!");
+    }
+
+    async function setPhotoAsHero(id) {
+      state.photos = state.photos.map(p => ({ ...p, isHero: p.id === id }));
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      renderStudioPhotos();
+      showRoyalToast("Set as Main Hero Portrait!");
+    }
+
+    async function movePhotoOrder(idx, dir) {
+      const target = idx + dir;
+      if (target < 0 || target >= state.photos.length) return;
+      const temp = state.photos[idx];
+      state.photos[idx] = state.photos[target];
+      state.photos[target] = temp;
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      renderStudioPhotos();
+    }
+
+    async function deleteStudioPhoto(id) {
+      if (state.photos.length <= 1) {
+        showRoyalToast("At least 1 portrait must remain.");
+        return;
+      }
+      state.photos = state.photos.filter(p => p.id !== id);
+      if (!state.photos.some(p => p.isHero)) state.photos[0].isHero = true;
+      await savePersistentData();
+      renderHeroAndCoverflow();
+      renderStudioPhotos();
+      showRoyalToast("Photo deleted.");
+    }
+
+    // =========================================================================
+    // TAB 2: 18 ROSES, 18 CANDLES & 18 BILLS FULL CRUD
+    // =========================================================================
+    function switchCrudCategory(cat) {
+      activeCrudCat = cat;
+      document.querySelectorAll(".ccat-btn").forEach(btn => {
+        btn.className = btn.dataset.ccat === cat
+          ? "ccat-btn px-4 py-2 rounded-xl text-xs font-extrabold bg-[#d4af37] text-[#040d21] cursor-pointer"
+          : "ccat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-sky-100 cursor-pointer";
+      });
+      renderStudioCrudList();
+    }
+
+    function renderStudioCrudList() {
+      document.getElementById("count-roses").textContent = state.eighteens.filter(x => x.category === "18 Roses").length;
+      document.getElementById("count-candles").textContent = state.eighteens.filter(x => x.category === "18 Candles").length;
+      document.getElementById("count-bills").textContent = state.eighteens.filter(x => x.category === "18 Bills").length;
+
+      const list = state.eighteens.filter(x => x.category === activeCrudCat);
+      document.getElementById("studio-crud-list").innerHTML = list.map((item, idx) => `
+        <div class="p-3 rounded-2xl bg-[#081b44]/85 border border-[#d4af37]/45 grid sm:grid-cols-[auto_1fr_1fr_auto] gap-2.5 items-center">
+          <span class="w-8 h-8 rounded-full bg-[#d4af37] text-[#040d21] font-baroque font-black text-xs flex items-center justify-center">
+            ${idx + 1}
+          </span>
+          <input type="text" value="${escapeAttr(item.name)}" onchange="inlineEditEighteen('${item.id}', 'name', this.value)"
+            class="px-3 py-2 rounded-xl bg-[#040d21]/90 border border-sky-400/35 text-xs font-bold text-white" />
+          <input type="text" value="${escapeAttr(item.role || '')}" placeholder="Role / Relationship" onchange="inlineEditEighteen('${item.id}', 'role', this.value)"
+            class="px-3 py-2 rounded-xl bg-[#040d21]/90 border border-sky-400/35 text-xs text-sky-200" />
+          <div class="flex items-center gap-1 justify-end">
+            <button onclick="moveEighteenItem('${item.id}', -1)" title="Move Up" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold cursor-pointer">↑</button>
+            <button onclick="moveEighteenItem('${item.id}', 1)" title="Move Down" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold cursor-pointer">↓</button>
+            <button onclick="deleteEighteenItem('${item.id}')" title="Delete" class="px-2.5 py-1.5 rounded-lg bg-rose-500/25 hover:bg-rose-500/40 text-rose-200 text-xs font-bold cursor-pointer">Delete</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function addNewEighteenItem(e) {
+      e.preventDefault();
+      const name = document.getElementById("new-item-name").value.trim();
+      const role = document.getElementById("new-item-role").value.trim();
+      if (!name) return;
+      state.eighteens.push({
+        id: "e_" + Date.now(),
+        category: activeCrudCat,
+        name,
+        role
+      });
+      document.getElementById("new-item-name").value = "";
+      document.getElementById("new-item-role").value = "";
+      await savePersistentData();
+      renderEighteensPavilions(false);
+      renderStudioCrudList();
+      showRoyalToast(`Added to ${activeCrudCat}!`);
+    }
+
+    async function inlineEditEighteen(id, field, val) {
+      const item = state.eighteens.find(x => x.id === id);
+      if (item) item[field] = val.trim();
+      await savePersistentData();
+      renderEighteensPavilions(false);
+      showRoyalToast("Updated!");
+    }
+
+    async function moveEighteenItem(id, dir) {
+      const catItems = state.eighteens.filter(x => x.category === activeCrudCat);
+      const pos = catItems.findIndex(x => x.id === id);
+      const targetPos = pos + dir;
+      if (targetPos < 0 || targetPos >= catItems.length) return;
+
+      const idxA = state.eighteens.findIndex(x => x.id === catItems[pos].id);
+      const idxB = state.eighteens.findIndex(x => x.id === catItems[targetPos].id);
+      const tmp = state.eighteens[idxA];
+      state.eighteens[idxA] = state.eighteens[idxB];
+      state.eighteens[idxB] = tmp;
+
+      await savePersistentData();
+      renderEighteensPavilions(false);
+      renderStudioCrudList();
+    }
+
+    async function deleteEighteenItem(id) {
+      state.eighteens = state.eighteens.filter(x => x.id !== id);
+      await savePersistentData();
+      renderEighteensPavilions(false);
+      renderStudioCrudList();
+      showRoyalToast("Removed from list.");
+    }
+
+    // =========================================================================
+    // TAB 3 & TAB 4: CONFIGURATION SAVE, HTML EXPORT & JSON BACKUP
+    // =========================================================================
+    async function saveConfigurationDetails() {
+      state.settings = {
+        name: document.getElementById("cfg-name").value.trim() || DEFAULT_STATE.settings.name,
+        dateTime: document.getElementById("cfg-datetime").value || DEFAULT_STATE.settings.dateTime,
+        venue: document.getElementById("cfg-venue").value.trim() || DEFAULT_STATE.settings.venue,
+        address: document.getElementById("cfg-address").value.trim() || DEFAULT_STATE.settings.address,
+        mapUrl: document.getElementById("cfg-mapurl").value.trim() || DEFAULT_STATE.settings.mapUrl,
+        password: document.getElementById("cfg-password").value.trim() || "debut18",
+        dressNote: document.getElementById("cfg-dressnote").value.trim() || DEFAULT_STATE.settings.dressNote
+      };
+      await savePersistentData();
+      renderSettingsAndQR();
+      showRoyalToast("Debutante & Location details saved!");
+    }
+
+    function downloadReadyToPublishHtml() {
+      const bakedScript = `<script>window.__BAKED_ROYAL_DEBUT__ = ${JSON.stringify(state)};<\/script>`;
+      let docHtml = document.documentElement.outerHTML;
+      docHtml = docHtml.replace("<head>", `<head>\n${bakedScript}`);
+      const blob = new Blob(["<!DOCTYPE html>\n" + docHtml], { type: "text/html;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = `${state.settings.name.toLowerCase().replace(/\s+/g, "-")}-royal-18th-debut.html`;
+      link.click();
+      showRoyalToast("Ready-to-Publish HTML downloaded! Drag & drop on Netlify Drop, Vercel, or GitHub Pages.");
+    }
+
+    function exportJsonBackup() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "royal-debut-backup.json";
+      link.click();
+      showRoyalToast("JSON backup exported!");
+    }
+
+    async function importJsonBackup(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        if (parsed.settings && parsed.photos && parsed.eighteens) {
+          state = parsed;
+          await savePersistentData();
+          renderAllPalaceUI();
+          showRoyalToast("Backup restored successfully!");
+        }
+      } catch (err) {
+        showRoyalToast("Invalid JSON backup file.");
+      }
+    }
+
+    // =========================================================================
+    // PALACE DOORS, PROCEDURAL HARP + MUSIC BOX WALTZ & SWATCH INTERACTION
+    // =========================================================================
+    function openPalaceDoors() {
+      const gate = document.getElementById("palace-gate");
+      gate.classList.add("opening");
+      spawnFireworkBurst(window.innerWidth / 2, window.innerHeight / 2, 120);
+      toggleRoyalWaltz(true);
+      setTimeout(() => gate.classList.add("opened"), 1150);
+    }
+
+    function selectFabricSwatch(name, hex) {
+      spawnFireworkBurst(window.innerWidth / 2, window.innerHeight * 0.65, 28);
+      showRoyalToast(`Approved Attire Shade: ${name} (${hex.toUpperCase()})`);
+    }
+
+    // Procedural Harp + Music Box Fairy-Tale Waltz (Web Audio API)
+    let audioCtx = null, isPlaying = false, waltzLoop = null;
+    function toggleRoyalWaltz(forceOn = false) {
+      const label = document.getElementById("music-btn-label");
+      const eq = document.getElementById("audio-eq");
+      if (isPlaying && !forceOn) {
+        isPlaying = false;
+        clearInterval(waltzLoop);
+        label.textContent = "Waltz";
+        eq.classList.remove("eq-active");
+        return;
+      }
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        isPlaying = true;
+        label.textContent = "Playing";
+        eq.classList.add("eq-active");
+
+        const melody = [
+          392.00, 493.88, 587.33, 783.99, 659.25, 587.33,
+          440.00, 523.25, 659.25, 880.00, 783.99, 659.25,
+          392.00, 493.88, 587.33, 739.99, 659.25, 587.33
+        ];
+        let step = 0;
+        clearInterval(waltzLoop);
+        waltzLoop = setInterval(() => {
+          if (!isPlaying) return;
+          const now = audioCtx.currentTime;
+          // Music Box Bell Tone
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(melody[step % melody.length], now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.032, now + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.35);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 1.4);
+
+          // Soft Harp Bass Chord on Beat 1
+          if (step % 3 === 0) {
+            const bass = audioCtx.createOscillator();
+            const bGain = audioCtx.createGain();
+            bass.type = "triangle";
+            bass.frequency.setValueAtTime(melody[step % melody.length] / 2, now);
+            bGain.gain.setValueAtTime(0.0001, now);
+            bGain.gain.exponentialRampToValueAtTime(0.022, now + 0.05);
+            bGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.6);
+            bass.connect(bGain);
+            bGain.connect(audioCtx.destination);
+            bass.start(now);
+            bass.stop(now + 1.65);
+          }
+          step++;
+        }, 410);
+      } catch (e) {}
+    }
+
+    // Live Countdown Ticker
+    setInterval(() => {
+      const target = new Date(state.settings.dateTime).getTime();
+      const diff = Math.max(0, target - Date.now());
+      document.getElementById("cd-days").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+    }, 1000);
+
+    // =========================================================================
+    // MULTI-LAYER HTML5 CANVAS ENGINE + 3D MOUSE-TILT & PILLAR PARALLAX
+    // =========================================================================
+    const canvas = document.getElementById("royal-canvas");
+    const ctx = canvas.getContext("2d");
+    let diamonds = [], petals = [], bokehOrbs = [], fairyDust = [];
+
+    function resizeRoyalCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeRoyalCanvas);
+    resizeRoyalCanvas();
+
+    for (let i = 0; i < 85; i++) {
+      diamonds.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2.4 + 0.7,
+        a: Math.random(),
+        da: (Math.random() * 0.022 + 0.006) * (Math.random() < 0.5 ? 1 : -1)
+      });
+    }
+    for (let i = 0; i < 38; i++) {
+      petals.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 6 + 3.2,
+        vy: Math.random() * 0.65 + 0.25,
+        phase: Math.random() * Math.PI * 2,
+        gold: i % 3 === 0
+      });
+    }
+    for (let i = 0; i < 16; i++) {
+      bokehOrbs.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 28 + 14,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: -Math.random() * 0.25 - 0.08,
+        gold: i % 2 === 0
+      });
+    }
+
+    function spawnFireworkBurst(cx, cy, count = 26) {
+      const colors = ["#7dd3fc", "#38bdf8", "#fff3c4", "#d4af37", "#ffffff"];
+      for (let i = 0; i < count; i++) {
+        const ang = Math.random() * Math.PI * 2;
+        const spd = Math.random() * 4.8 + 1.2;
+        fairyDust.push({
+          x: cx, y: cy,
+          vx: Math.cos(ang) * spd,
+          vy: Math.sin(ang) * spd - 0.8,
+          life: 1,
+          size: Math.random() * 3.2 + 1.2,
+          color: colors[i % colors.length]
+        });
+      }
+    }
+
+    window.addEventListener("mousemove", e => {
+      if (Math.random() < 0.45) {
+        fairyDust.push({
+          x: e.clientX, y: e.clientY,
+          vx: (Math.random() - 0.5) * 1.4,
+          vy: (Math.random() - 0.5) * 1.4 - 0.4,
+          life: 0.9,
+          size: Math.random() * 2.6 + 1,
+          color: Math.random() < 0.5 ? "#fff3c4" : "#7dd3fc"
+        });
+      }
+    });
+
+    window.addEventListener("click", e => spawnFireworkBurst(e.clientX, e.clientY, 22));
+
+    function renderCanvasLoop() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Golden & Sky-Blue Bokeh Orbs
+      bokehOrbs.forEach(b => {
+        b.x += b.vx;
+        b.y += b.vy;
+        if (b.y < -40) { b.y = canvas.height + 40; b.x = Math.random() * canvas.width; }
+        ctx.save();
+        ctx.globalAlpha = 0.09;
+        ctx.fillStyle = b.gold ? "#fff3c4" : "#7dd3fc";
+        ctx.beginPath();
+        ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      // Twinkling Diamond Starfield
+      diamonds.forEach(d => {
+        d.a += d.da;
+        if (d.a >= 1 || d.a <= 0.15) d.da *= -1;
+        ctx.save();
+        ctx.globalAlpha = d.a;
+        ctx.fillStyle = "#e0f2fe";
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      // Drifting Sky-Blue Silk Rose Petals
+      petals.forEach(p => {
+        p.y += p.vy;
+        p.x += Math.sin(p.phase) * 0.6;
+        p.phase += 0.02;
+        if (p.y > canvas.height + 16) { p.y = -16; p.x = Math.random() * canvas.width; }
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.phase);
+        ctx.globalAlpha = 0.72;
+        ctx.fillStyle = p.gold ? "#fff3c4" : "#7dd3fc";
+        ctx.beginPath();
+        ctx.ellipse(0, 0, p.r, p.r * 0.48, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      // Fairy Dust & Firework Bursts
+      for (let i = fairyDust.length - 1; i >= 0; i--) {
+        const f = fairyDust[i];
+        f.x += f.vx;
+        f.y += f.vy;
+        f.life -= 0.022;
+        if (f.life <= 0) { fairyDust.splice(i, 1); continue; }
+        ctx.save();
+        ctx.globalAlpha = f.life;
+        ctx.fillStyle = f.color;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      requestAnimationFrame(renderCanvasLoop);
+    }
+
+    // 3D Mouse-Tilt Hover on Palace Artifact Cards
+    document.addEventListener("mousemove", e => {
+      document.querySelectorAll(".tilt-card").forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
+          const rx = ((e.clientY - rect.top) / rect.height - 0.5) * -7;
+          const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 7;
+          card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+        } else {
+          card.style.transform = "";
+        }
+      });
+    });
+
+    // Subtle Scroll Parallax on Palace Pillars
+    window.addEventListener("scroll", () => {
+      const y = window.scrollY * 0.12;
+      const pl = document.getElementById("pillar-left");
+      const pr = document.getElementById("pillar-right");
+      if (pl) pl.style.backgroundPositionY = `${y}px`;
+      if (pr) pr.style.backgroundPositionY = `${y}px`;
+    });
+
+    // Staggered Scroll Reveals
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    }, { threshold: 0.1 });
+
+    function showRoyalToast(msg) {
+      const toast = document.getElementById("royal-toast");
+      document.getElementById("royal-toast-msg").textContent = msg;
+      toast.classList.remove("translate-y-24", "opacity-0");
+      setTimeout(() => toast.classList.add("translate-y-24", "opacity-0"), 3400);
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+    function escapeAttr(s) {
+      return String(s).replace(/'/g, "\\'").replace(/"/g, "&quot;");
+    }
+
+    window.addEventListener("DOMContentLoaded", async () => {
+      document.querySelectorAll(".reveal-palace").forEach(el => revealObserver.observe(el));
+      renderCanvasLoop();
+      lucide.createIcons();
+      await loadPersistentData();
+      renderAllPalaceUI();
+    });
+  </script>
+</body>
+</html>
