@@ -33,8 +33,8 @@
       --sky-bright: #38bdf8;
       --gold-light: #fef08a;
       --gold-mid: #eab308;
-      --card-surface: rgba(11, 29, 66, 0.92);
-      --border-gold: rgba(234, 179, 8, 0.35);
+      --card-surface: rgba(11, 29, 66, 0.93);
+      --border-gold: rgba(234, 179, 8, 0.38);
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -62,6 +62,60 @@
       background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2338bdf8' stroke-width='1'%3E%3Cpath d='M40 5 C50 20, 60 30, 75 40 C60 50, 50 60, 40 75 C30 60, 20 50, 5 40 C20 30, 30 20, 40 5 Z'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E");
     }
 
+    /* ================= 60FPS SCROLL REVEAL ANIMATIONS ================= */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      background: linear-gradient(90deg, #38bdf8, #fef08a, #eab308);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 1050;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0) scale(0.98);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translate3d(-26px, 16px, 0);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translate3d(26px, 16px, 0);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal.is-visible,
+    .reveal-left.is-visible,
+    .reveal-right.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-left, .reveal-right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
     .font-script { font-family: 'Great Vibes', cursive; }
     .font-royal { font-family: 'Cinzel Decorative', serif; }
     .font-editorial { font-family: 'Cormorant Garamond', serif; }
@@ -78,7 +132,7 @@
       -webkit-text-fill-color: transparent;
     }
 
-    /* 3D PALACE DOORS ENTRANCE GATE */
+    /* ================= 3D PALACE DOORS ENTRANCE GATE ================= */
     #entranceGate {
       position: fixed;
       inset: 0;
@@ -195,8 +249,8 @@
     .countdown-box { background: linear-gradient(180deg, rgba(14, 41, 94, 0.95), rgba(7, 20, 48, 0.98)); border: 1px solid rgba(56, 189, 248, 0.4); border-radius: 16px; padding: 0.85rem 0.5rem; text-align: center; }
     .countdown-num { font-family: 'Cinzel Decorative', serif; font-size: clamp(1.35rem, 4vw, 2rem); font-weight: 700; color: #fef08a; line-height: 1.1; }
 
-    .gallery-card { border-radius: 18px; overflow: hidden; border: 1.5px solid rgba(250, 204, 21, 0.35); background: #081736; cursor: pointer; transition: transform 0.25s ease; }
-    .gallery-card:hover { transform: translateY(-4px); }
+    .gallery-card { border-radius: 18px; overflow: hidden; border: 1.5px solid rgba(250, 204, 21, 0.35); background: #081736; cursor: pointer; transition: transform 0.25s ease, border-color 0.25s ease; }
+    .gallery-card:hover { transform: translateY(-4px); border-color: #fef08a; }
     .gallery-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
 
     .swatch-pill { display: flex; align-items: center; gap: 0.65rem; background: rgba(7, 19, 44, 0.9); border: 1px solid rgba(186, 230, 253, 0.25); border-radius: 999px; padding: 0.45rem 0.95rem 0.45rem 0.5rem; font-size: 0.88rem; font-weight: 600; }
@@ -219,6 +273,8 @@
   </style>
 </head>
 <body>
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
   <div class="royal-pattern-bg"></div>
 
   <div class="butterfly-layer" aria-hidden="true">
@@ -305,24 +361,24 @@
       </svg>
     </div>
 
-    <div class="badge rounded-pill px-3 py-2 mb-3" style="background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(250, 204, 21, 0.45); color: #fef08a;">
+    <div class="badge rounded-pill px-3 py-2 mb-3 reveal" style="background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(250, 204, 21, 0.45); color: #fef08a;">
       <i class="bi bi-crown-fill me-1"></i> EIGHTEEN YEARS OF GRACE & MAGIC
     </div>
 
-    <h1 class="font-script display-2 text-gold-gradient mb-0" id="heroDebutanteName">Princess Sophia</h1>
-    <p class="font-royal text-sky-gradient fs-5 fw-bold mb-4">IS TURNING EIGHTEEN</p>
+    <h1 class="font-script display-2 text-gold-gradient mb-0 reveal" id="heroDebutanteName">Princess Sophia</h1>
+    <p class="font-royal text-sky-gradient fs-5 fw-bold mb-4 reveal">IS TURNING EIGHTEEN</p>
 
-    <div class="portrait-medallion mb-4">
+    <div class="portrait-medallion mb-4 reveal">
       <div class="portrait-ring-outer"></div>
       <div class="portrait-ring-inner"></div>
       <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=80" alt="Debutante Portrait" class="portrait-img" id="heroPortraitImg" />
     </div>
 
-    <p class="font-editorial fst-italic fs-4 text-light mx-auto mb-4" style="max-width: 650px;" id="heroQuote">
+    <p class="font-editorial fst-italic fs-4 text-light mx-auto mb-4 reveal" style="max-width: 650px;" id="heroQuote">
       “A dream is a wish your heart makes — join us under the royal sky-blue stars as she steps into eighteen.”
     </p>
 
-    <div class="row g-2 g-md-3 justify-content-center mx-auto mb-3" style="max-width: 560px;">
+    <div class="row g-2 g-md-3 justify-content-center mx-auto mb-3 reveal" style="max-width: 560px;">
       <div class="col-3"><div class="countdown-box"><div class="countdown-num" id="cdDays">00</div><div class="small text-info text-uppercase fw-semibold" style="font-size:0.7rem;">Days</div></div></div>
       <div class="col-3"><div class="countdown-box"><div class="countdown-num" id="cdHours">00</div><div class="small text-info text-uppercase fw-semibold" style="font-size:0.7rem;">Hours</div></div></div>
       <div class="col-3"><div class="countdown-box"><div class="countdown-num" id="cdMins">00</div><div class="small text-info text-uppercase fw-semibold" style="font-size:0.7rem;">Mins</div></div></div>
@@ -332,7 +388,7 @@
 
   <!-- GALLERY SECTION -->
   <section id="gallery" class="container py-4 position-relative" style="z-index: 2;">
-    <div class="royal-card p-3 p-md-4">
+    <div class="royal-card p-3 p-md-4 reveal">
       <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
         <div>
           <span class="text-uppercase small fw-bold text-info">Pre-Debut Portraits</span>
@@ -350,7 +406,7 @@
   <section class="container py-4 position-relative" style="z-index: 2;">
     <div class="row g-4">
       <div class="col-12 col-lg-6" id="location">
-        <div class="royal-card p-4 h-100 d-flex flex-column justify-content-between">
+        <div class="royal-card p-4 h-100 d-flex flex-column justify-content-between reveal-left">
           <div>
             <span class="text-uppercase small fw-bold text-info">When & Where</span>
             <h2 class="font-royal h4 text-gold-gradient mb-3">Grand Venue & Schedule</h2>
@@ -382,7 +438,7 @@
       </div>
 
       <div class="col-12 col-lg-6" id="dresscode">
-        <div class="royal-card p-4 h-100">
+        <div class="royal-card p-4 h-100 reveal-right">
           <span class="text-uppercase small fw-bold text-warning">Strictly Observed</span>
           <h2 class="font-royal h4 text-sky-gradient mb-2">Required Guest Attire</h2>
           <p class="small text-light opacity-90 mb-3">
@@ -417,7 +473,7 @@
 
   <!-- 18 ROSES, 18 CANDLES & 18 BILLS -->
   <section id="court18" class="container py-4 mb-5 position-relative" style="z-index: 2;">
-    <div class="royal-card p-3 p-md-4">
+    <div class="royal-card p-3 p-md-4 reveal">
       <div class="text-center mb-3">
         <span class="text-uppercase small fw-bold text-info">The Royal Entourage</span>
         <h2 class="font-royal h3 text-gold-gradient mb-1">The Debutante’s 18s</h2>
@@ -444,7 +500,7 @@
     </div>
   </section>
 
-  <footer class="text-center py-4 border-top border-secondary border-opacity-25 small text-info opacity-75 position-relative" style="z-index: 2;">
+  <footer class="text-center py-4 border-top border-secondary border-opacity-25 small text-info opacity-75 position-relative reveal" style="z-index: 2;">
     <div class="font-script fs-3 text-gold-gradient mb-1" id="footerSignature">Princess Sophia @ 18</div>
     <div>We can’t wait to celebrate this magical night with you!</div>
   </footer>
@@ -587,7 +643,7 @@
        ILAGAY DITO ANG IYONG FIREBASE REALTIME DATABASE URL PARA MAG-SYNC SA LAHAT
        Halimbawa: "https://debut-18th-default-rtdb.asia-southeast1.firebasedatabase.app"
        ========================================================================= */
-    const FIREBASE_DB_URL = "https://debut-18th-default-rtdb.firebaseio.com/DATABASE_URL_HERE";
+    const FIREBASE_DB_URL = "https://debut-18th-default-rtdb.firebaseio.com/DATABASE_URL_HERE/debutData";
 
     const DEFAULT_STATE = {
       password: "debut18",
@@ -673,6 +729,37 @@
     let appState = structuredClone(DEFAULT_STATE);
     let activeCourtTab = "roses";
 
+    /* ================= 60FPS INTERSECTION OBSERVER SCROLL ANIMATIONS ================= */
+    const scrollObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+
+    function registerScrollAnimations(root = document) {
+      root.querySelectorAll(".reveal, .reveal-left, .reveal-right").forEach((el) => {
+        if (!el.classList.contains("is-visible")) {
+          scrollObserver.observe(el);
+        }
+      });
+    }
+
+    let scrollTicking = false;
+    window.addEventListener("scroll", () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+        const bar = document.getElementById("scrollProgressBar");
+        if (bar) bar.style.transform = `scaleX(${progress})`;
+        scrollTicking = false;
+      });
+    }, { passive: true });
+
     function hasValidFirebase() {
       return FIREBASE_DB_URL && FIREBASE_DB_URL.startsWith("https://");
     }
@@ -709,7 +796,6 @@
             localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
             renderAll();
           } else {
-            // Unang beses: i-push ang default data sa Firebase
             await saveState();
           }
           document.getElementById("syncBadge").innerHTML = `<i class="bi bi-cloud-check-fill"></i> Live Synced`;
@@ -747,7 +833,6 @@
       }
     }
 
-    /* ================= IMAGE COMPRESSOR (PARA MABILIS SA CLOUD) ================= */
     function compressImageFile(file, maxWidth = 650, quality = 0.72) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
@@ -830,18 +915,20 @@
       renderGallery();
       renderCourtList();
       renderCrudLists();
+      registerScrollAnimations();
     }
 
     function renderGallery() {
       const grid = document.getElementById("galleryGrid");
-      grid.innerHTML = (appState.gallery || []).map(photo => `
-        <div class="col-12 col-sm-6 col-md-4">
+      grid.innerHTML = (appState.gallery || []).map((photo, idx) => `
+        <div class="col-12 col-sm-6 col-md-4 reveal" style="transition-delay: ${Math.min(idx * 90, 360)}ms;">
           <div class="gallery-card" onclick="openLightbox('${photo.url.replace(/'/g, "\\'")}', '${(photo.caption || "").replace(/'/g, "\\'")}')">
             <img src="${photo.url}" alt="${photo.caption}" loading="lazy" />
             <div class="p-2 text-center small text-info fw-semibold">${photo.caption || "Royal Portrait"}</div>
           </div>
         </div>
       `).join("");
+      registerScrollAnimations(grid);
     }
 
     function openLightbox(url, caption) {
@@ -864,8 +951,8 @@
         return;
       }
 
-      container.innerHTML = filtered.map(item => `
-        <div class="col-12 col-md-6 col-lg-4">
+      container.innerHTML = filtered.map((item, idx) => `
+        <div class="col-12 col-md-6 col-lg-4 reveal" style="transition-delay: ${Math.min((idx % 6) * 55, 275)}ms;">
           <div class="court-item-card">
             <div class="court-num">${item.num}</div>
             <div class="overflow-hidden">
@@ -875,6 +962,7 @@
           </div>
         </div>
       `).join("");
+      registerScrollAnimations(container);
     }
 
     function renderCrudLists() {
@@ -958,7 +1046,10 @@
         const gate = document.getElementById("entranceGate");
         gate.classList.add("opening");
         toggleWaltzMusic(true);
-        setTimeout(() => gate.classList.add("opened"), 850);
+        setTimeout(() => {
+          gate.classList.add("opened");
+          registerScrollAnimations();
+        }, 850);
       });
 
       document.getElementById("musicToggleBtn").addEventListener("click", () => toggleWaltzMusic(false));
